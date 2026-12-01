@@ -1,21 +1,252 @@
 {
-  "diaInicial": "23/11/2026",
-  "diaFinal": "27/11/2026",
+  "diaInicial": "30/11/2026",
+  "diaFinal": "04/12/2026",
   "cardapio": [
     {
       "dia": "Segunda-feira",
-      "data": "23/11/2026",
+      "data": "30/11/2026",
       "itens": [
-        "Alface",
-        "Cenoura",
+        "Mix de folhas",
+        "Beterraba",
         "Molho de ervas",
         "Arroz parboilizado",
         "Arroz integral",
         "Feijão",
-        "Proteína de soja",
-        "Creme de aipim",
-        "Almôndegas ao molho escuro",
-        "Banana"
+        "Lentilha",
+        "Farofa de batata palha",
+        "Estrogonofe de frango",
+        "Laranja"
+      ],
+      "pratos": [
+        {
+          "nome": "Mix de folhas",
+          "categoria": "salada",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Rúcula e alface"
+        },
+        {
+          "nome": "Beterraba",
+          "categoria": "salada",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          }
+        },
+        {
+          "nome": "Molho de ervas",
+          "categoria": "molho",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Água, vinagre, ervas finas, cheiro verde e sal"
+        },
+        {
+          "nome": "Arroz parboilizado",
+          "categoria": "base",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Arroz parboilizado, água, óleo de soja e sal"
+        },
+        {
+          "nome": "Arroz integral",
+          "categoria": "base",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Arroz integral, água, óleo de soja e sal"
+        },
+        {
+          "nome": "Feijão",
+          "categoria": "base",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, cebola e sal"
+        },
+        {
+          "nome": "Lentilha",
+          "categoria": "vegetariano",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Lentilha, água, óleo de soja, sal, páprica picante, cebola e cheiro verde"
+        },
+        {
+          "nome": "Farofa de batata palha",
+          "categoria": "guarnicao",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Farinha de mandioca, óleo de soja, colorau, páprica doce, páprica picante, batata palha industrializada e sal"
+        },
+        {
+          "nome": "Estrogonofe de frango",
+          "categoria": "carne",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": true,
+            "origemAnimal": true
+          },
+          "ingredientes": "Sassami de frango, óleo de soja, cebola, cheiro verde, creme de leite, páprica picante, chimichurri e sal"
+        },
+        {
+          "nome": "Laranja",
+          "categoria": "sobremesa",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          }
+        }
+      ]
+    },
+    {
+      "dia": "Terça-feira",
+      "data": "01/12/2026",
+      "itens": [
+        "Rúcula",
+        "Pepino",
+        "Molho de Mostarda",
+        "Arroz parboilizado",
+        "Arroz integral",
+        "Feijão",
+        "Proteína de soja refogada",
+        "Polenta",
+        "Suíno ensopado",
+        "Maçã"
+      ],
+      "pratos": [
+        {
+          "nome": "Rúcula",
+          "categoria": "salada",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          }
+        },
+        {
+          "nome": "Pepino",
+          "categoria": "salada",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          }
+        },
+        {
+          "nome": "Molho de Mostarda",
+          "categoria": "molho",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Água, vinagre, mostarda amarela e sal"
+        },
+        {
+          "nome": "Arroz parboilizado",
+          "categoria": "base",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Arroz parboilizado, água, óleo de soja e sal"
+        },
+        {
+          "nome": "Arroz integral",
+          "categoria": "base",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Arroz integral, água, óleo de soja e sal"
+        },
+        {
+          "nome": "Feijão",
+          "categoria": "base",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, cebola e sal"
+        },
+        {
+          "nome": "Proteína de soja refogada",
+          "categoria": "vegetariano",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Proteína texturizada de soja, cebola, cheiro verde, óleo de soja, chimichurri e sal"
+        },
+        {
+          "nome": "Polenta",
+          "categoria": "guarnicao",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Farinha de milho, óleo de soja, caldo de legumes em pó, salsão e sal"
+        },
+        {
+          "nome": "Suíno ensopado",
+          "categoria": "carne",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": true
+          },
+          "ingredientes": "Pernil suíno sem pele e sem osso, chimichurri, páprica picante, páprica doce, óleo de soja, cebola, colorau, extrato de tomate e sal"
+        },
+        {
+          "nome": "Maçã",
+          "categoria": "sobremesa",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          }
+        }
+      ]
+    },
+    {
+      "dia": "Quarta-feira",
+      "data": "02/12/2026",
+      "itens": [
+        "Alface",
+        "Rabanete",
+        "Molho de shoyu",
+        "Arroz parboilizado",
+        "Arroz integral",
+        "Feijão",
+        "Ervilha",
+        "Farofa de biju com cebola",
+        "Frango assado",
+        "Laranja"
       ],
       "pratos": [
         {
@@ -26,6 +257,122 @@
             "lacteos": false,
             "origemAnimal": false
           }
+        },
+        {
+          "nome": "Rabanete",
+          "categoria": "salada",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          }
+        },
+        {
+          "nome": "Molho de shoyu",
+          "categoria": "molho",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Água, vinagre, shoyu, orégano e sal"
+        },
+        {
+          "nome": "Arroz parboilizado",
+          "categoria": "base",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Arroz parboilizado, água, óleo de soja e sal"
+        },
+        {
+          "nome": "Arroz integral",
+          "categoria": "base",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Arroz integral, água, óleo de soja, alho, cebola e sal"
+        },
+        {
+          "nome": "Feijão",
+          "categoria": "base",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, cebola e sal"
+        },
+        {
+          "nome": "Ervilha",
+          "categoria": "vegetariano",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Ervilha partida, água, óleo de soja, sal, cheiro verde, cebola e curry"
+        },
+        {
+          "nome": "Farofa de biju com cebola",
+          "categoria": "guarnicao",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Farinha de milho biju, cebola, óleo vegetal e sal"
+        },
+        {
+          "nome": "Frango assado",
+          "categoria": "carne",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": true
+          },
+          "ingredientes": "Coxas de frango, chimichurri, páprica picante, páprica doce e sal"
+        },
+        {
+          "nome": "Laranja",
+          "categoria": "sobremesa",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          }
+        }
+      ]
+    },
+    {
+      "dia": "Quinta-feira",
+      "data": "03/12/2026",
+      "itens": [
+        "Mix de folhas",
+        "Cenoura",
+        "Molho de ervas",
+        "Arroz parboilizado",
+        "Arroz integral",
+        "Feijão",
+        "Lentilha",
+        "Macarrão ao pesto",
+        "Mix de carnes",
+        "Banana"
+      ],
+      "pratos": [
+        {
+          "nome": "Mix de folhas",
+          "categoria": "salada",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Alface e Rúcula"
         },
         {
           "nome": "Cenoura",
@@ -44,7 +391,7 @@
             "lacteos": false,
             "origemAnimal": false
           },
-          "ingredientes": "Água, vinagre, ervas finas e sal"
+          "ingredientes": "Água, vinagre, ervas finas, cheiro verde e sal"
         },
         {
           "nome": "Arroz parboilizado",
@@ -74,37 +421,37 @@
             "lacteos": false,
             "origemAnimal": false
           },
-          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, alho, cebola, sal"
+          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, cebola e sal"
         },
         {
-          "nome": "Proteína de soja",
+          "nome": "Lentilha",
           "categoria": "vegetariano",
           "alergenos": {
             "gluten": false,
             "lacteos": false,
             "origemAnimal": false
           },
-          "ingredientes": "Proteína texturizada de soja, cebola, cheiro verde, óleo de soja e sal"
+          "ingredientes": "Lentilha, água, óleo de soja, sal, páprica picante, cheiro verde, cebola e tomate"
         },
         {
-          "nome": "Creme de aipim",
+          "nome": "Macarrão ao pesto",
+          "categoria": "guarnicao",
+          "alergenos": {
+            "gluten": true,
+            "lacteos": true,
+            "origemAnimal": true
+          },
+          "ingredientes": "Macarrão de sêmola com ovos, ricota, óleo de soja, manjericão fresco, sal e pimenta"
+        },
+        {
+          "nome": "Mix de carnes",
           "categoria": "guarnicao",
           "alergenos": {
             "gluten": false,
             "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Aipim, água, açafrão, cebola, óleo de soja e sal"
-        },
-        {
-          "nome": "Almôndegas ao molho escuro",
-          "categoria": "carne",
-          "alergenos": {
-            "gluten": true,
-            "lacteos": false,
             "origemAnimal": true
           },
-          "ingredientes": "Almôndega pré pronta (Carne bovina, água, gordura bovina, proteína de soja, carne de frango, cebola, farinha de rosca, sal, glutamato monossódico, açúcar e aromatizante natural) óleo de soja, cebola, tomate, extrato de tomate, cheiro verde, pimenta calabresa e sal"
+          "ingredientes": "Frango, carne suína, linguiça, cebola, cenoura, espinafre, chimichurri, pimenta calabresa, páprica defumada e sal"
         },
         {
           "nome": "Banana",
@@ -118,138 +465,23 @@
       ]
     },
     {
-      "dia": "Terça-feira",
-      "data": "24/11/2026",
+      "dia": "Sexta-feira",
+      "data": "04/12/2026",
       "itens": [
-        "Mix de folhas",
-        "Pepino",
-        "Molho shoyu",
-        "Arroz parboilizado",
-        "Arroz integral",
-        "Feijão",
-        "Mix de grãos",
-        "Abóbora",
-        "Frango assado",
-        "Laranja"
-      ],
-      "pratos": [
-        {
-          "nome": "Mix de folhas",
-          "categoria": "salada",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Alface e rúcula"
-        },
-        {
-          "nome": "Pepino",
-          "categoria": "salada",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          }
-        },
-        {
-          "nome": "Molho shoyu",
-          "categoria": "molho",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Água, vinagre e shoyu"
-        },
-        {
-          "nome": "Arroz parboilizado",
-          "categoria": "base",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Arroz parboilizado, água, óleo de soja e sal"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "base",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Arroz integral, água, óleo de soja e sal"
-        },
-        {
-          "nome": "Feijão",
-          "categoria": "base",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, alho, cebola, sal"
-        },
-        {
-          "nome": "Mix de grãos",
-          "categoria": "vegetariano",
-          "alergenos": {
-            "gluten": true,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Grão de bico, trigo em grãos, milho verde, ervilha, cebola, páprica picante, cheiro verde, óleo de soja e sal"
-        },
-        {
-          "nome": "Abóbora",
-          "categoria": "guarnicao",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          }
-        },
-        {
-          "nome": "Frango assado",
-          "categoria": "carne",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": true
-          },
-          "ingredientes": "Cortes de frango desossado, chimichurri, páprica doce, páprica picante e sal"
-        },
-        {
-          "nome": "Laranja",
-          "categoria": "sobremesa",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          }
-        }
-      ]
-    },
-    {
-      "dia": "Quarta-feira",
-      "data": "25/11/2026",
-      "itens": [
-        "Rúcula",
+        "Repolho",
         "Beterraba",
         "Molho de ervas",
         "Arroz parboilizado",
         "Arroz integral",
         "Feijão",
-        "Ervilha",
-        "Farofa simples",
-        "Bisteca suína ao vinagrete",
-        "Maçã"
+        "Mix de grãos",
+        "Abobrinha refogada",
+        "Bisteca ao barbecue",
+        "Laranja"
       ],
       "pratos": [
         {
-          "nome": "Rúcula",
+          "nome": "Repolho",
           "categoria": "salada",
           "alergenos": {
             "gluten": false,
@@ -274,7 +506,7 @@
             "lacteos": false,
             "origemAnimal": false
           },
-          "ingredientes": "Água, vinagre, ervas finas e sal"
+          "ingredientes": "Água, vinagre, ervas finas, cheiro verde e sal"
         },
         {
           "nome": "Arroz parboilizado",
@@ -304,267 +536,37 @@
             "lacteos": false,
             "origemAnimal": false
           },
-          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, alho, cebola, sal"
+          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, cebola e sal"
         },
         {
-          "nome": "Ervilha",
+          "nome": "Mix de grãos",
           "categoria": "vegetariano",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Ervilha partida, água, óleo de soja, sal, páprica picante, cheiro verde, cebola e tomate"
-        },
-        {
-          "nome": "Farofa simples",
-          "categoria": "guarnicao",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Farinha de mandioca, óleo de soja, cebola, colorau, cheiro verde e sal"
-        },
-        {
-          "nome": "Bisteca suína ao vinagrete",
-          "categoria": "carne",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": true
-          },
-          "ingredientes": "Bisteca suína, pimenta calabresa, páprica doce, óleo de soja, cebola, tomate, cheiro verde, pimentão e sal"
-        },
-        {
-          "nome": "Maçã",
-          "categoria": "sobremesa",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          }
-        }
-      ]
-    },
-    {
-      "dia": "Quinta-feira",
-      "data": "26/11/2026",
-      "itens": [
-        "Mix de folhas",
-        "Cenoura",
-        "Molho mostarda agridoce",
-        "Arroz parboilizado",
-        "Arroz integral",
-        "Feijão",
-        "Lentilha",
-        "Batata doce",
-        "Frango assado",
-        "Banana"
-      ],
-      "pratos": [
-        {
-          "nome": "Mix de folhas",
-          "categoria": "salada",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Rúcula e alface"
-        },
-        {
-          "nome": "Cenoura",
-          "categoria": "salada",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          }
-        },
-        {
-          "nome": "Molho mostarda agridoce",
-          "categoria": "molho",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Água, vinagre, mostarda amarela e açúcar mascavo"
-        },
-        {
-          "nome": "Arroz parboilizado",
-          "categoria": "base",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Arroz parboilizado, água, óleo de soja e sal"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "base",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Arroz integral, água, óleo de soja, alho, cebola e sal"
-        },
-        {
-          "nome": "Feijão",
-          "categoria": "base",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, alho, cebola, sal"
-        },
-        {
-          "nome": "Lentilha",
-          "categoria": "vegetariano",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Lentilha, água, óleo de soja, sal, páprica picante, cheiro verde, cebola e tomate"
-        },
-        {
-          "nome": "Batata doce",
-          "categoria": "guarnicao",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          }
-        },
-        {
-          "nome": "Frango assado",
-          "categoria": "carne",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": true
-          },
-          "ingredientes": "Coxas de frango, chimichurri, páprica doce, páprica picante e sal"
-        },
-        {
-          "nome": "Banana",
-          "categoria": "sobremesa",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          }
-        }
-      ]
-    },
-    {
-      "dia": "Sexta-feira",
-      "data": "27/11/2026",
-      "itens": [
-        "Alface",
-        "Rabanete",
-        "Molho shoyu",
-        "Arroz parboilizado",
-        "Arroz integral",
-        "Feijão",
-        "Lentilha",
-        "Macarrão alho e óleo",
-        "Suíno ensopado",
-        "Laranja"
-      ],
-      "pratos": [
-        {
-          "nome": "Alface",
-          "categoria": "salada",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          }
-        },
-        {
-          "nome": "Rabanete",
-          "categoria": "salada",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          }
-        },
-        {
-          "nome": "Molho shoyu",
-          "categoria": "molho",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Água, vinagre e shoyu"
-        },
-        {
-          "nome": "Arroz parboilizado",
-          "categoria": "base",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Arroz parboilizado, água, óleo de soja e sal"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "base",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Arroz integral, água, óleo de soja, alho, cebola e sal"
-        },
-        {
-          "nome": "Feijão",
-          "categoria": "base",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Feijão, (podendo variar em preto, carioca ou vermelho), água, óleo de soja, louro em folhas, alho, cebola, sal"
-        },
-        {
-          "nome": "Lentilha",
-          "categoria": "vegetariano",
-          "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Lentilha, água, óleo de soja, sal, páprica picante, cheiro verde, cebola e tomate"
-        },
-        {
-          "nome": "Macarrão alho e óleo",
-          "categoria": "guarnicao",
           "alergenos": {
             "gluten": true,
             "lacteos": false,
-            "origemAnimal": true
+            "origemAnimal": false
           },
-          "ingredientes": "Massa de sêmola de trigo com ovos, óleo de soja, alho e sal"
+          "ingredientes": "Grão de bico, trigo em grãos, ervilha, milho, cebola, cheiro verde, óleo de soja e sal"
         },
         {
-          "nome": "Suíno ensopado",
+          "nome": "Abobrinha refogada",
+          "categoria": "guarnicao",
+          "alergenos": {
+            "gluten": false,
+            "lacteos": false,
+            "origemAnimal": false
+          },
+          "ingredientes": "Abobrinha verde, óleo de soja, cebola, cheiro verde, pimenta preta e sal"
+        },
+        {
+          "nome": "Bisteca ao barbecue",
           "categoria": "carne",
           "alergenos": {
             "gluten": false,
             "lacteos": false,
             "origemAnimal": true
           },
-          "ingredientes": "Carne suína, chimichurri, páprica doce, páprica pimenta calabresa, cebola, tomate, colorau, cheiro verde e sal"
+          "ingredientes": "Bisteca suína, óleo de soja, shoyu, barbecue industrializado, pimenta calabresa e sal"
         },
         {
           "nome": "Laranja",
@@ -588,7 +590,7 @@
       "itens": []
     }
   ],
-  "fonteUrl": "http://siteru.paginas.ufsc.br/files/2026/11/Card%C3%A1pio-de-23-a-27.11.2026.pdf",
+  "fonteUrl": "http://siteru.paginas.ufsc.br/files/2026/11/Card%C3%A1pio-CCA-de-30.11-a-04.12.2026.pdf",
   "versao": 2,
-  "atualizadoEm": "2026-11-25T23:20:25.398Z"
+  "atualizadoEm": "2026-12-01T04:36:07.447Z"
 }

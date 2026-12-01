@@ -1,33 +1,33 @@
 {
-  "diaInicial": "23/11/2026",
-  "diaFinal": "29/11/2026",
+  "diaInicial": "30/11/2026",
+  "diaFinal": "6/12/2026",
   "cardapio": [
     {
       "dia": "SEGUNDA",
-      "data": "23/11/2026",
+      "data": "30/11/2026",
       "itens": [
-        "Salada de pepino",
+        "Salada de cenoura ralada",
         "Salada de acelga",
         "Molho de mostarda",
         "Arroz Parboilizado",
         "Arroz Integral",
         "Feijão Preto",
-        "Canjiquinha",
+        "Batata palha",
         "Ervilha refogada",
-        "Frango ao molho sugo",
+        "Strogonoff de frango",
         "Fruta"
       ],
       "cafe": [
         "Café passado",
         "Leite",
-        "Chá de erva doce",
-        "Pão tipo francês c/ creme vegetal",
+        "Chá de Hortelã",
+        "Pão tipo francês",
         "Bolo de fubá",
         "Fruta"
       ],
       "pratos": [
         {
-          "nome": "Salada de pepino",
+          "nome": "Salada de cenoura ralada",
           "categoria": "salada"
         },
         {
@@ -51,7 +51,7 @@
           "categoria": "base"
         },
         {
-          "nome": "Canjiquinha",
+          "nome": "Batata palha",
           "categoria": "guarnicao"
         },
         {
@@ -59,7 +59,7 @@
           "categoria": "vegetariano"
         },
         {
-          "nome": "Frango ao molho sugo",
+          "nome": "Strogonoff de frango",
           "categoria": "carne"
         },
         {
@@ -70,30 +70,30 @@
     },
     {
       "dia": "TERÇA",
-      "data": "24/11/2026",
+      "data": "1/12/2026",
       "itens": [
-        "Salada duo de beterraba com cenoura ralada",
+        "Salada de pepino",
         "Salada mix de folhas",
         "Molho rosê",
         "Arroz Parboilizado",
         "Arroz Integral",
         "Feijão Carioca",
-        "Farofa Crocante",
+        "Aipim cozido",
         "Proteína de soja",
-        "Bisteca acebolada",
-        "Arroz doce"
+        "Bisteca ao molho barbecue",
+        "Pudim"
       ],
       "cafe": [
         "Café passado",
         "Leite",
         "Chá cidreira",
         "Pão tipo francês c/ geléia",
-        "Torta salgada com legumes",
+        "Torta salgada com PTS",
         "Fruta"
       ],
       "pratos": [
         {
-          "nome": "Salada duo de beterraba com cenoura ralada",
+          "nome": "Salada de pepino",
           "categoria": "salada"
         },
         {
@@ -117,7 +117,7 @@
           "categoria": "base"
         },
         {
-          "nome": "Farofa Crocante",
+          "nome": "Aipim cozido",
           "categoria": "guarnicao"
         },
         {
@@ -125,28 +125,28 @@
           "categoria": "vegetariano"
         },
         {
-          "nome": "Bisteca acebolada",
+          "nome": "Bisteca ao molho barbecue",
           "categoria": "carne"
         },
         {
-          "nome": "Arroz doce",
+          "nome": "Pudim",
           "categoria": "sobremesa"
         }
       ]
     },
     {
       "dia": "QUARTA",
-      "data": "25/11/2026",
+      "data": "2/12/2026",
       "itens": [
-        "Salada de abobrinha",
-        "Salada de repolho colorido",
+        "Salada mix de legumes",
+        "Salada de acelga",
         "Molho de limão",
         "Arroz Parboilizado",
         "Arroz Integral",
         "Feijão Preto",
-        "Polentra cremosa",
+        "Batata dorê",
         "Lentilha refogada",
-        "Coxa de frango ao molho caipira",
+        "Frango acebolado",
         "Fruta"
       ],
       "cafe": [
@@ -154,16 +154,16 @@
         "Leite",
         "Chá de erva doce",
         "Pão tipo francês c/ creme vegetal",
-        "Bolo de cenoura",
+        "Bolo de laranja",
         "Fruta"
       ],
       "pratos": [
         {
-          "nome": "Salada de abobrinha",
+          "nome": "Salada mix de legumes",
           "categoria": "salada"
         },
         {
-          "nome": "Salada de repolho colorido",
+          "nome": "Salada de acelga",
           "categoria": "salada"
         },
         {
@@ -183,7 +183,7 @@
           "categoria": "base"
         },
         {
-          "nome": "Polentra cremosa",
+          "nome": "Batata dorê",
           "categoria": "guarnicao"
         },
         {
@@ -191,7 +191,7 @@
           "categoria": "vegetariano"
         },
         {
-          "nome": "Coxa de frango ao molho caipira",
+          "nome": "Frango acebolado",
           "categoria": "carne"
         },
         {
@@ -202,17 +202,17 @@
     },
     {
       "dia": "QUINTA",
-      "data": "26/11/2026",
+      "data": "3/12/2026",
       "itens": [
         "Salada de beterraba cozida",
         "Salada mix de folhas",
-        "Molho oriental",
+        "Molho vinagrete",
         "Arroz Parboilizado",
         "Arroz Integral",
         "Feijão Vermelho",
-        "Batata doce assada",
-        "Grão de bico ao molho sugo",
-        "Frango ao molho xadrez",
+        "Polenta",
+        "Ervilha refogada",
+        "Linguiça Toscana",
         "Docinho"
       ],
       "cafe": [
@@ -220,7 +220,7 @@
         "Leite",
         "Chá de hortelã",
         "Pão tipo francês c/ geléia",
-        "Torta salgada com PTS",
+        "Torta salgada com legumes",
         "Fruta"
       ],
       "pratos": [
@@ -233,7 +233,7 @@
           "categoria": "salada"
         },
         {
-          "nome": "Molho oriental",
+          "nome": "Molho vinagrete",
           "categoria": "molho"
         },
         {
@@ -249,15 +249,15 @@
           "categoria": "base"
         },
         {
-          "nome": "Batata doce assada",
+          "nome": "Polenta",
           "categoria": "guarnicao"
         },
         {
-          "nome": "Grão de bico ao molho sugo",
+          "nome": "Ervilha refogada",
           "categoria": "vegetariano"
         },
         {
-          "nome": "Frango ao molho xadrez",
+          "nome": "Linguiça Toscana",
           "categoria": "carne"
         },
         {
@@ -268,17 +268,17 @@
     },
     {
       "dia": "SEXTA",
-      "data": "27/11/2026",
+      "data": "4/12/2026",
       "itens": [
-        "Salada de tabule",
-        "Salada de acelga com repolho roxo",
+        "Salada de cenoura cozida",
+        "Salada mix de repolho roxo com acelga",
         "Molho rosê",
         "Arroz Parboilizado",
         "Arroz Integral",
         "Feijão Preto",
-        "Aipim cozido",
-        "Ervilha refogada",
-        "Carne moída ao molho de cabutiá",
+        "Macarrão ao molho de ervas",
+        "Feijão branco",
+        "Carne moída ao molho de legumes",
         "Fruta"
       ],
       "cafe": [
@@ -286,16 +286,16 @@
         "Leite",
         "Chá de erva doce",
         "Pão tipo francês c/ creme vegetal",
-        "Bolo de laranja",
+        "Bolo de milho",
         "Fruta"
       ],
       "pratos": [
         {
-          "nome": "Salada de tabule",
+          "nome": "Salada de cenoura cozida",
           "categoria": "salada"
         },
         {
-          "nome": "Salada de acelga com repolho roxo",
+          "nome": "Salada mix de repolho roxo com acelga",
           "categoria": "salada"
         },
         {
@@ -315,15 +315,15 @@
           "categoria": "base"
         },
         {
-          "nome": "Aipim cozido",
+          "nome": "Macarrão ao molho de ervas",
           "categoria": "guarnicao"
         },
         {
-          "nome": "Ervilha refogada",
+          "nome": "Feijão branco",
           "categoria": "vegetariano"
         },
         {
-          "nome": "Carne moída ao molho de cabutiá",
+          "nome": "Carne moída ao molho de legumes",
           "categoria": "carne"
         },
         {
@@ -334,22 +334,22 @@
     },
     {
       "dia": "SÁBADO",
-      "data": "28/11/2026",
+      "data": "5/12/2026",
       "itens": [
-        "Salada de abobrinha com milho verde",
+        "Salada de pepino",
         "Salada de acelga",
-        "Molho vinagrete",
+        "Molho oriental",
         "Arroz Parboilizado",
         "Arroz Integral",
         "Feijão Carioca",
-        "Farofa de cenoura",
-        "Feijão branco",
-        "Bisteca ao molho oriental",
-        "Canjica doce"
+        "Canjiquinha",
+        "Ervilha refogada",
+        "Bisteca acebolada",
+        "Gelatina"
       ],
       "pratos": [
         {
-          "nome": "Salada de abobrinha com milho verde",
+          "nome": "Salada de pepino",
           "categoria": "salada"
         },
         {
@@ -357,7 +357,7 @@
           "categoria": "salada"
         },
         {
-          "nome": "Molho vinagrete",
+          "nome": "Molho oriental",
           "categoria": "molho"
         },
         {
@@ -373,45 +373,45 @@
           "categoria": "base"
         },
         {
-          "nome": "Farofa de cenoura",
+          "nome": "Canjiquinha",
           "categoria": "guarnicao"
         },
         {
-          "nome": "Feijão branco",
+          "nome": "Ervilha refogada",
           "categoria": "vegetariano"
         },
         {
-          "nome": "Bisteca ao molho oriental",
+          "nome": "Bisteca acebolada",
           "categoria": "carne"
         },
         {
-          "nome": "Canjica doce",
+          "nome": "Gelatina",
           "categoria": "sobremesa"
         }
       ]
     },
     {
       "dia": "DOMINGO",
-      "data": "29/11/2026",
+      "data": "6/12/2026",
       "itens": [
-        "Salada de cenoura ralada",
-        "Salada de repolho",
+        "Salada de beterraba ralada",
+        "Salada de repolho verde",
         "Molho verde",
         "Arroz Parboilizado",
         "Arroz Integral",
         "Feijão Preto",
-        "Mix de legumes cozidos",
-        "Lentilha refogada",
-        "Almôndegas ao molho sugo",
+        "Farofa de couve",
+        "Lentinha refogada",
+        "Frango ao molho de tomate",
         "Fruta"
       ],
       "pratos": [
         {
-          "nome": "Salada de cenoura ralada",
+          "nome": "Salada de beterraba ralada",
           "categoria": "salada"
         },
         {
-          "nome": "Salada de repolho",
+          "nome": "Salada de repolho verde",
           "categoria": "salada"
         },
         {
@@ -431,15 +431,15 @@
           "categoria": "base"
         },
         {
-          "nome": "Mix de legumes cozidos",
+          "nome": "Farofa de couve",
           "categoria": "guarnicao"
         },
         {
-          "nome": "Lentilha refogada",
+          "nome": "Lentinha refogada",
           "categoria": "vegetariano"
         },
         {
-          "nome": "Almôndegas ao molho sugo",
+          "nome": "Frango ao molho de tomate",
           "categoria": "carne"
         },
         {
@@ -453,7 +453,7 @@
     "almoco",
     "jantar"
   ],
-  "fonteUrl": "http://rujve.paginas.ufsc.br/files/2026/11/CARD%C3%81PIO-23-%C3%80-29-DE-NOV-ATUALIZADO.pdf",
+  "fonteUrl": "http://rujve.paginas.ufsc.br/files/2026/11/CARD%C3%81PIO-SERVEBEM-RU-JOINVILLE-30-DE-NOV-%C3%80-06-DEZ-1.pdf",
   "versao": 2,
-  "atualizadoEm": "2026-11-25T23:15:25.119Z"
+  "atualizadoEm": "2026-12-01T04:36:02.646Z"
 }
