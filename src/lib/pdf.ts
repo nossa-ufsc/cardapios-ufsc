@@ -7,29 +7,33 @@
 
 import { extractText, getDocumentProxy } from 'unpdf';
 
+export const MAX_PDF_PAGINAS = 25;
+
 export interface TextItem {
   x: number;
   y: number;
   str: string;
 }
 
-async function carregar(buf: Uint8Array) {
-  // pdf.js "transfere" (desanexa) o ArrayBuffer recebido, então clonamos a cada
-  // chamada para permitir múltiplos carregamentos do mesmo PDF (ex.: PDF mensal
-  // do Curitibanos, lido página a página).
-  return getDocumentProxy(buf.slice());
+async function liberar(pdf: unknown): Promise<void> {
+  const doc = pdf as { destroy?: () => Promise<void> | void };
+  if (typeof doc?.destroy === 'function') {
+    await Promise.resolve(doc.destroy()).catch(() => {});
+  }
 }
 
-/** Texto corrido do PDF inteiro (todas as páginas mescladas). */
-export async function extrairTexto(buf: Uint8Array): Promise<string> {
-  const pdf = await carregar(buf);
-  const { text } = await extractText(pdf, { mergePages: true });
-  return text;
+async function carregar(buf: Uint8Array, maxPaginas = MAX_PDF_PAGINAS) {
+  // pdf.js "transfere" (desanexa) o ArrayBuffer recebido, então clonamos uma única
+  // vez por abertura de documento para preservar o buffer do chamador.
+  const pdf = await getDocumentProxy(buf.slice());
+  if (pdf.numPages > maxPaginas) {
+    await liberar(pdf);
+    throw new Error(`PDF excede o limite de ${maxPaginas} páginas (${pdf.numPages}).`);
+  }
+  return pdf;
 }
 
-/** Itens de texto posicionados de uma página (1-based). */
-export async function extrairItens(buf: Uint8Array, pagina: number): Promise<TextItem[]> {
-  const pdf = await carregar(buf);
+async function lerItensPagina(pdf: Awaited<ReturnType<typeof getDocumentProxy>>, pagina: number): Promise<TextItem[]> {
   const page = await pdf.getPage(pagina);
   const content = await page.getTextContent();
   const itens: TextItem[] = [];
@@ -41,9 +45,51 @@ export async function extrairItens(buf: Uint8Array, pagina: number): Promise<Tex
   return itens;
 }
 
-export async function numeroDePaginas(buf: Uint8Array): Promise<number> {
-  const pdf = await carregar(buf);
-  return pdf.numPages;
+/** Texto corrido do PDF inteiro (todas as páginas mescladas). */
+export async function extrairTexto(buf: Uint8Array, maxPaginas = MAX_PDF_PAGINAS): Promise<string> {
+  const pdf = await carregar(buf, maxPaginas);
+  try {
+    const { text } = await extractText(pdf, { mergePages: true });
+    return text;
+  } finally {
+    await liberar(pdf);
+  }
+}
+
+/** Itens de texto posicionados de uma página (1-based). */
+export async function extrairItens(buf: Uint8Array, pagina: number, maxPaginas = MAX_PDF_PAGINAS): Promise<TextItem[]> {
+  const pdf = await carregar(buf, maxPaginas);
+  try {
+    if (pagina < 1 || pagina > pdf.numPages) {
+      throw new Error(`Página ${pagina} fora do intervalo do PDF (1..${pdf.numPages}).`);
+    }
+    return await lerItensPagina(pdf, pagina);
+  } finally {
+    await liberar(pdf);
+  }
+}
+
+/** Extrai todas as páginas em uma única abertura do PDF (sem clonar o buffer a cada página). */
+export async function extrairTodasPaginas(buf: Uint8Array, maxPaginas = MAX_PDF_PAGINAS): Promise<TextItem[][]> {
+  const pdf = await carregar(buf, maxPaginas);
+  try {
+    const paginas: TextItem[][] = [];
+    for (let p = 1; p <= pdf.numPages; p++) {
+      paginas.push(await lerItensPagina(pdf, p));
+    }
+    return paginas;
+  } finally {
+    await liberar(pdf);
+  }
+}
+
+export async function numeroDePaginas(buf: Uint8Array, maxPaginas = MAX_PDF_PAGINAS): Promise<number> {
+  const pdf = await carregar(buf, maxPaginas);
+  try {
+    return pdf.numPages;
+  } finally {
+    await liberar(pdf);
+  }
 }
 
 /**

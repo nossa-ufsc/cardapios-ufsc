@@ -113,13 +113,14 @@ async function scrape(): Promise<Menu> {
     .filter(Boolean);
   if (!hrefs.length) throw new Error('Nenhum link de PDF encontrado no site do RU de Joinville.');
 
-  const urls = [...new Set(hrefs.map((h) => resolverUrl(h, URL_SITE)))].slice(-CANDIDATOS);
+  const candidatos = [...new Set(hrefs)].slice(-CANDIDATOS);
   const menus: Menu[] = [];
-  for (const url of urls) {
+  for (const href of candidatos) {
     try {
+      const url = resolverUrl(href, URL_SITE);
       menus.push({ ...(await parseJoinvillePdf(await fetchBinary(url))), fonteUrl: url });
     } catch (err) {
-      console.error(`• Joinville: ignorando ${url} (${err instanceof Error ? err.message : err})`);
+      console.error(`• Joinville: ignorando ${href} (${err instanceof Error ? err.message : err})`);
     }
   }
   if (!menus.length) throw new Error('Nenhum PDF do RU de Joinville pôde ser lido.');

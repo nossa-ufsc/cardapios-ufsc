@@ -20,7 +20,7 @@
 import type { CampusScraper, Menu, MenuItem, MenuPrato, MenuCategoria, MenuRefeicao } from '../lib/types.js';
 import { carregarPagina, resolverUrl } from '../lib/html.js';
 import { fetchBinary } from '../lib/http.js';
-import { extrairItens, agruparEmLinhas, numeroDePaginas, type TextItem } from '../lib/pdf.js';
+import { extrairTodasPaginas, agruparEmLinhas, type TextItem } from '../lib/pdf.js';
 import { extrairItensDocx } from '../lib/docx.js';
 import { extrairSemana, DIAS_MAIUSCULO_FEIRA } from '../lib/table.js';
 import { parseDataExtenso, normalizarData, extrairData, hojeBrasilia } from '../lib/dates.js';
@@ -281,9 +281,7 @@ function parsearPagina(itens: TextItem[]): MenuItem[] | null {
 
 /** Parse puro a partir do buffer do PDF (exportado para backtest). */
 export async function parseTrindadePdf(buf: Uint8Array): Promise<Menu> {
-  const n = await numeroDePaginas(buf);
-  const paginas: TextItem[][] = [];
-  for (let p = 1; p <= n; p++) paginas.push(await extrairItens(buf, p));
+  const paginas = await extrairTodasPaginas(buf);
   return parseTrindadePaginas(paginas);
 }
 

@@ -17,18 +17,41 @@ export async function enviarMenuParaConvex(
   if (!bases.length || !chave) return 'sem-config';
 
   const erros: string[] = [];
-  for (const base of bases) {
+  for (let i = 0; i < bases.length; i++) {
+    const alvo = `target #${i + 1}`;
+    const base = validarBaseConvex(bases[i], alvo);
+    if (base instanceof Error) {
+      erros.push(`${alvo}: ${base.message}`);
+      continue;
+    }
     const res = await fetch(`${base}/ingest/menu`, {
       method: 'POST',
       headers: { 'content-type': 'application/json', authorization: `Bearer ${chave}` },
       body: JSON.stringify({ restaurantKey, menu }),
+      redirect: 'error',
       signal: AbortSignal.timeout(60_000),
-    }).catch((err: unknown) => err as Error);
-    if (res instanceof Error) erros.push(`${base}: ${res.message}`);
-    else if (!res.ok) erros.push(`${base}: HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
+    }).catch((err: unknown) => (err instanceof Error ? err : new Error(String(err))));
+    if (res instanceof Error) erros.push(`${alvo}: ${res.message}`);
+    else if (!res.ok) erros.push(`${alvo}: HTTP ${res.status}: ${(await res.text().catch(() => '')).slice(0, 300)}`);
   }
   if (erros.length) throw new Error(`Convex /ingest/menu -> ${erros.join(' | ')}`);
   return 'enviado';
+}
+
+function validarBaseConvex(raw: string, alvo: string): string | Error {
+  let parsed: URL;
+  try {
+    parsed = new URL(raw);
+  } catch {
+    return new Error(`CONVEX_SITE_URL inválido (${alvo})`);
+  }
+  if (parsed.protocol !== 'https:') {
+    return new Error(`CONVEX_SITE_URL deve usar https: (${alvo})`);
+  }
+  if (parsed.username || parsed.password) {
+    return new Error(`CONVEX_SITE_URL não pode conter credenciais (${alvo})`);
+  }
+  return parsed.toString().replace(/\/$/, '');
 }
 
 function convexSiteUrls(): string[] {

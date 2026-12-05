@@ -6,7 +6,7 @@
 import type { CampusScraper, Menu, MenuItem, MenuPrato, MenuCategoria } from '../lib/types.js';
 import { carregarPagina, resolverUrl } from '../lib/html.js';
 import { fetchBinary } from '../lib/http.js';
-import { extrairItens, agruparEmLinhas, numeroDePaginas, type TextItem } from '../lib/pdf.js';
+import { extrairTodasPaginas, agruparEmLinhas, type TextItem } from '../lib/pdf.js';
 import { extrairSemana, colunasDaSemana, DIAS_MAIUSCULO_FEIRA } from '../lib/table.js';
 import { indiceDoDia } from '../lib/slots.js';
 import { classificarPorNome, extrairAlergenos, anexarIngredientes, normalizar, prato } from '../lib/categorias.js';
@@ -26,7 +26,8 @@ const ehRuido = (s: string) => RUIDO.test(s) || FRAGMENTO_LEGENDA.test(s.trim())
 
 /** Parse puro a partir do buffer do PDF (exportado para backtest). */
 export async function parseAraranguaPdf(buf: Uint8Array, ano?: number): Promise<Menu> {
-  const itens = await extrairItens(buf, 1);
+  const paginas = await extrairTodasPaginas(buf);
+  const itens = paginas[0] ?? [];
   // Sem ano explícito (produção), resolve por mês — dd/mm na virada de ano não
   // pode herdar o ano errado (dez visto em jan é do ano anterior, e vice-versa).
   const anoBase: AnoPadrao = ano ?? anoParaMes(hojeBrasilia());
@@ -53,7 +54,7 @@ export async function parseAraranguaPdf(buf: Uint8Array, ano?: number): Promise<
 
   // v2: pratos com categoria + alergênicos declarados na própria célula, e a
   // lista de ingredientes da página 2.
-  const ingredientes = await extrairListaDeIngredientes(buf);
+  const ingredientes = extrairListaDeIngredientes(paginas.slice(1));
   const brutas = colunasDaSemana(itens, opts);
   if (brutas) {
     brutas.cabecalho.forEach((cab, i) => {
@@ -148,11 +149,10 @@ function pratosDaColuna(coluna: TextItem[]): MenuPrato[] {
 // "CARNES:" / "GUARNIÇÕES" como títulos e linhas "NOME DO PRATO: ingredientes."
 // Sem separação por dia — casamos por nome ao longo da semana.
 
-async function extrairListaDeIngredientes(buf: Uint8Array): Promise<Map<string, string>> {
+function extrairListaDeIngredientes(paginasIngredientes: TextItem[][]): Map<string, string> {
   const mapa = new Map<string, string>();
-  const paginas = await numeroDePaginas(buf);
-  for (let p = 2; p <= paginas; p++) {
-    for (const linha of agruparEmLinhas(await extrairItens(buf, p))) {
+  for (const pagina of paginasIngredientes) {
+    for (const linha of agruparEmLinhas(pagina)) {
       const texto = linha.map((c) => c.str).join(' ').trim();
       const m = texto.match(/^([A-ZÀ-Ü][A-ZÀ-Ü0-9 ,.'’()\-\/]{2,80}?):\s*(.+)$/);
       if (!m || /^(carnes?|guarni[çc][õo]es|saladas?|sobremesas?)$/i.test(m[1].trim())) continue;

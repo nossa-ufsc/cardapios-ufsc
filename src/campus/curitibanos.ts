@@ -6,7 +6,7 @@
 import type { CampusScraper, Menu, MenuItem, MenuPrato, MenuCategoria } from '../lib/types.js';
 import { carregarPagina, resolverUrl } from '../lib/html.js';
 import { fetchBinary } from '../lib/http.js';
-import { extrairItens, numeroDePaginas, agruparEmLinhas, juntarCelulas, type TextItem } from '../lib/pdf.js';
+import { extrairTodasPaginas, agruparEmLinhas, juntarCelulas, type TextItem } from '../lib/pdf.js';
 import { extrairSemana, colunasDaSemana, DIAS_TITLE_FEIRA } from '../lib/table.js';
 import { indiceDoDia } from '../lib/slots.js';
 import { classificarPorNome, extrairAlergenos, limparMarcadores, prato } from '../lib/categorias.js';
@@ -29,12 +29,11 @@ export async function parseCuritibanosPdf(buf: Uint8Array, hoje?: Date): Promise
   const ref = hoje ?? hojeBrasilia();
   // dd/mm ou dd/mmm sem ano: resolve por mês (virada de ano dez↔jan correta).
   const ano = anoParaMes(ref);
-  const totalPaginas = await numeroDePaginas(buf);
+  const paginas = await extrairTodasPaginas(buf);
 
   const semanas: MenuItem[][] = [];
   let almocoEJantar = false;
-  for (let p = 1; p <= totalPaginas; p++) {
-    const itens = await extrairItens(buf, p);
+  for (const itens of paginas) {
     const opts = {
       diaLabels: DIAS_TITLE_FEIRA,
       normalizarData: (raw: string) => extrairData(raw, ano),

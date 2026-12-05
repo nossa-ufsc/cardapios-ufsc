@@ -16,8 +16,8 @@ async function scrape(): Promise<Menu> {
   if (!img) {
     throw new Error('Nenhuma imagem de cardápio encontrada na página do RU Blumenau.');
   }
-  // Força https: os paginas.ufsc.br servem TLS válido e iOS (ATS) bloqueia http.
-  const url = resolverUrl(img, URL_SITE).replace(/^http:\/\//, 'https://');
+  // resolverUrl valida a allowlist UFSC e promove http → https (iOS ATS bloqueia http).
+  const url = resolverUrl(img, URL_SITE);
   return {
     diaInicial: null,
     diaFinal: null,

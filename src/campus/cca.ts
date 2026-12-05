@@ -19,7 +19,7 @@
 import type { CampusScraper, Menu, MenuAlergenos, MenuCategoria, MenuPrato } from '../lib/types.js';
 import { carregarPagina, resolverUrl } from '../lib/html.js';
 import { fetchBinary } from '../lib/http.js';
-import { extrairItens, agruparEmLinhas, numeroDePaginas, type TextItem } from '../lib/pdf.js';
+import { extrairTodasPaginas, agruparEmLinhas, type TextItem } from '../lib/pdf.js';
 import { colunasDaSemana } from '../lib/table.js';
 import { alocarSlots, inferirDatas, indiceDoDia, type DiaParseado } from '../lib/slots.js';
 import { classificarPorNome, normalizar, prato } from '../lib/categorias.js';
@@ -344,16 +344,16 @@ function diasDaTabela(itens: TextItem[]): DiaParseado[] {
 
 /** Parse puro a partir do buffer do PDF (exportado para backtest/inspeção). */
 export async function parseCcaPdf(buf: Uint8Array): Promise<Menu> {
-  const paginas = await numeroDePaginas(buf);
+  const paginas = await extrairTodasPaginas(buf);
   let dias: DiaParseado[] = [];
-  for (let p = 2; p <= paginas; p++) {
-    const linhas = agruparEmLinhas(await extrairItens(buf, p)).map((l) =>
+  for (let p = 1; p < paginas.length; p++) {
+    const linhas = agruparEmLinhas(paginas[p]).map((l) =>
       l.map((c) => c.str).join(' ').replace(/\s+/g, ' ').trim()
     );
     const dia = parsearPaginaDoDia(linhas);
     if (dia && dia.itens.length) dias.push(dia);
   }
-  if (dias.length < 3) dias = diasDaTabela(await extrairItens(buf, 1));
+  if (dias.length < 3) dias = diasDaTabela(paginas[0] ?? []);
   if (dias.length < 3) {
     throw new Error(`Layout do PDF do RU CCA não reconhecido (${dias.length} dia(s) reconhecidos).`);
   }

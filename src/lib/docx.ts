@@ -5,13 +5,16 @@
 // (x = X_INICIAL + coluna * LARGURA_COLUNA), bastando para os parsers que
 // separam "coluna da esquerda" de "conteúdo" por x.
 
-import { unzipSync } from 'fflate';
+import { Unzip, UnzipInflate, UnzipPassThrough } from 'fflate';
 import * as cheerio from 'cheerio';
 import type { TextItem } from './pdf.js';
 
 const X_INICIAL = 20;
 const LARGURA_COLUNA = 150;
 const PASSO_Y = 12;
+
+export const MAX_DOCX_XML_BYTES = 10 * 1024 * 1024; // 10 MiB
+const CHUNK_SIZE = 4 * 1024; // 4 KiB por push — limita expansão máxima por iteração
 
 export interface OpcoesDocx {
   /**
@@ -20,6 +23,60 @@ export interface OpcoesDocx {
    * itens desejados (ex.: juntar "Arroz / Arroz integral / Feijão").
    */
   celula?: (paragrafos: string[]) => string[];
+  /** Limite máximo de bytes descomprimidos para word/document.xml (default: 10 MiB). */
+  maxBytes?: number;
+}
+
+function extrairDocumentXml(buf: Uint8Array, maxBytes: number): Uint8Array {
+  const chunks: Uint8Array[] = [];
+  let totalBytes = 0;
+  let encontrado = false;
+  let concluido = false;
+  let erro: Error | null = null;
+
+  const unzipper = new Unzip();
+  unzipper.register(UnzipInflate);
+  unzipper.register(UnzipPassThrough);
+
+  unzipper.onfile = (file) => {
+    if (file.name !== 'word/document.xml' || encontrado || erro) return;
+    encontrado = true;
+    if (file.originalSize !== undefined && file.originalSize > maxBytes) {
+      erro = new Error(`word/document.xml excede o limite de ${maxBytes} bytes (declarado: ${file.originalSize})`);
+      return;
+    }
+    file.ondata = (err, data, final) => {
+      if (erro) return;
+      if (err) {
+        erro = err;
+        return;
+      }
+      totalBytes += data.byteLength;
+      if (totalBytes > maxBytes) {
+        erro = new Error(`word/document.xml excede o limite de ${maxBytes} bytes`);
+        return;
+      }
+      if (data.byteLength > 0) chunks.push(data);
+      if (final) concluido = true;
+    };
+    file.start();
+  };
+
+  for (let offset = 0; offset < buf.byteLength && !erro && !concluido; offset += CHUNK_SIZE) {
+    const fim = Math.min(offset + CHUNK_SIZE, buf.byteLength);
+    unzipper.push(buf.subarray(offset, fim), fim === buf.byteLength);
+  }
+
+  if (erro) throw erro;
+  if (!encontrado || !concluido) throw new Error('.docx sem word/document.xml');
+
+  const xml = new Uint8Array(totalBytes);
+  let pos = 0;
+  for (const chunk of chunks) {
+    xml.set(chunk, pos);
+    pos += chunk.byteLength;
+  }
+  return xml;
 }
 
 function textoDoParagrafo($: cheerio.CheerioAPI, p: any): string {
@@ -34,9 +91,7 @@ function textoDoParagrafo($: cheerio.CheerioAPI, p: any): string {
 
 /** Itens de texto do corpo do documento, em ordem, numa única "página". */
 export function extrairItensDocx(buf: Uint8Array, opcoes: OpcoesDocx = {}): TextItem[] {
-  const arquivos = unzipSync(buf);
-  const xml = arquivos['word/document.xml'];
-  if (!xml) throw new Error('.docx sem word/document.xml');
+  const xml = extrairDocumentXml(buf, opcoes.maxBytes ?? MAX_DOCX_XML_BYTES);
   const $ = cheerio.load(new TextDecoder().decode(xml), { xml: true });
   const celula = opcoes.celula ?? ((ps) => ps);
 
