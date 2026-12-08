@@ -1,22 +1,23 @@
 {
-  "diaInicial": "30/11/2026",
-  "diaFinal": "06/12/2026",
+  "diaInicial": "07/12/2026",
+  "diaFinal": "13/12/2026",
   "cardapio": [
     {
       "dia": "SEGUNDA-FEIRA",
-      "data": "30/11/2026",
+      "data": "07/12/2026",
       "itens": [
         "Arroz parboilizado / Arroz integral / Feijão",
-        "Sassami empanado",
-        "COMPLEMENTO: Creme de ervilha",
-        "Acelga e beterraba",
-        "Molho de mostarda",
+        "Filé de peixe empanado",
+        "COMPLEMENTO: Couve à mineira",
+        "Alface e cenoura ralada",
+        "Vinagrete",
         "Laranja"
       ],
       "pratos": [
         {
           "nome": "Arroz parboilizado",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "arroz parboilizado, sal, óleo de soja"
         },
         {
           "nome": "Arroz integral",
@@ -24,45 +25,54 @@
         },
         {
           "nome": "Feijão",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "feijão preto, cebola, sal, óleo de soja, tempero verde, alho, orégano, louro"
         },
         {
-          "nome": "Sassami empanado",
-          "categoria": "carne"
+          "nome": "Filé de peixe empanado",
+          "categoria": "carne",
+          "alergenos": {
+            "gluten": true
+          },
+          "ingredientes": "filé de pescada, farinha de rosca, farinha de trigo enriquecida com ferro e ácido fólico, água, sal e temperos*(alho em pó, cebola em pó e pimenta do reino). Contém glúten."
         },
         {
-          "nome": "Creme de ervilha",
-          "categoria": "guarnicao"
+          "nome": "Couve à mineira",
+          "categoria": "guarnicao",
+          "ingredientes": "couve folha, cebola, óleo de soja, sal"
         },
         {
           "nome": "Laranja",
-          "categoria": "sobremesa"
+          "categoria": "sobremesa",
+          "ingredientes": "laranja"
         },
         {
-          "nome": "Acelga e beterraba",
+          "nome": "Alface e cenoura ralada",
           "categoria": "salada"
         },
         {
-          "nome": "Molho de mostarda",
-          "categoria": "molho"
+          "nome": "Vinagrete",
+          "categoria": "molho",
+          "ingredientes": "água, tomate, cebola, vinagre, tempero verde, sal"
         }
       ]
     },
     {
       "dia": "TERÇA-FEIRA",
-      "data": "01/12/2026",
+      "data": "08/12/2026",
       "itens": [
         "Arroz parboilizado / Arroz integral / Feijão com vegetais",
-        "Carne moída com milho (almoço)/ Almôndegas ao molho vermelho (jantar)",
-        "COMPLEMENTO: Farofa com couve",
-        "Alface e pepino",
+        "Estrogonofe de frango",
+        "COMPLEMENTO: Batata palha (almoço)/ Batata ao forno (jantar)",
+        "Agrião e beterraba ralada",
         "Molho de mostarda",
-        "Maçã"
+        "Banana"
       ],
       "pratos": [
         {
           "nome": "Arroz parboilizado",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "arroz parboilizado, sal, óleo de soja"
         },
         {
           "nome": "Arroz integral",
@@ -70,97 +80,108 @@
         },
         {
           "nome": "Feijão com vegetais",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "feijão preto, chuchu, abóbora, batata doce, cebola, sal, óleo de soja, tempero verde, alho em pasta, orégano, louro"
         },
         {
-          "nome": "Carne moída com milho",
-          "categoria": "carne",
-          "refeicao": "almoco"
+          "nome": "Estrogonofe de frango",
+          "categoria": "carne"
         },
         {
-          "nome": "Almôndegas ao molho vermelho",
-          "categoria": "carne",
-          "refeicao": "jantar"
+          "nome": "Batata palha",
+          "categoria": "guarnicao",
+          "refeicao": "almoco",
+          "ingredientes": "batata palha industrializada (batata, óleo vegetal de palma e sal)"
         },
         {
-          "nome": "Farofa com couve",
-          "categoria": "guarnicao"
+          "nome": "Batata ao forno",
+          "categoria": "guarnicao",
+          "refeicao": "jantar",
+          "ingredientes": "batata inglesa, óleo de soja, sal"
         },
         {
-          "nome": "Maçã",
-          "categoria": "sobremesa"
+          "nome": "Banana",
+          "categoria": "sobremesa",
+          "ingredientes": "banana"
         },
         {
-          "nome": "Alface e pepino",
+          "nome": "Agrião e beterraba ralada",
           "categoria": "salada"
         },
         {
           "nome": "Molho de mostarda",
-          "categoria": "molho"
+          "categoria": "molho",
+          "ingredientes": "molho de mostarda, água, azeite de oliva, vinagre, tempero verde, alho em pasta, sal"
         }
       ]
     },
     {
       "dia": "QUARTA-FEIRA",
-      "data": "02/12/2026",
+      "data": "09/12/2026",
       "itens": [
-        "Arroz parboilizado / Arroz integral / Feijão carioca",
-        "Iscas de carne aceboladas",
-        "COMPLEMENTO: Abobrinha refogada",
-        "Couve folha e cenoura ralada",
+        "Arroz parboilizado / Arroz integral / Feijão",
+        "Lombo suíno acebolado ao molho agridoce",
+        "COMPLEMENTO: Jardineira de legumes II",
+        "Acelga e pepino",
         "Vinagrete",
-        "Banana"
-      ],
-      "pratos": [
-        {
-          "nome": "Arroz parboilizado",
-          "categoria": "base"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "base"
-        },
-        {
-          "nome": "Feijão carioca",
-          "categoria": "base"
-        },
-        {
-          "nome": "Iscas de carne aceboladas",
-          "categoria": "carne"
-        },
-        {
-          "nome": "Abobrinha refogada",
-          "categoria": "guarnicao"
-        },
-        {
-          "nome": "Banana",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Couve folha e cenoura ralada",
-          "categoria": "salada"
-        },
-        {
-          "nome": "Vinagrete",
-          "categoria": "molho"
-        }
-      ]
-    },
-    {
-      "dia": "QUINTA-FEIRA",
-      "data": "03/12/2026",
-      "itens": [
-        "Arroz parboilizado / Arroz integral / Feijão carioca",
-        "Frango ao curry",
-        "COMPLEMENTO: Brócolis cozido",
-        "Acelga e beterraba ralada",
-        "Molho de mostarda",
         "Maçã"
       ],
       "pratos": [
         {
           "nome": "Arroz parboilizado",
+          "categoria": "base",
+          "ingredientes": "arroz parboilizado, sal, óleo de soja"
+        },
+        {
+          "nome": "Arroz integral",
           "categoria": "base"
+        },
+        {
+          "nome": "Feijão",
+          "categoria": "base",
+          "ingredientes": "feijão preto, cebola, sal, óleo de soja, tempero verde, alho, orégano, louro"
+        },
+        {
+          "nome": "Lombo suíno acebolado ao molho agridoce",
+          "categoria": "carne"
+        },
+        {
+          "nome": "Jardineira de legumes II",
+          "categoria": "guarnicao",
+          "ingredientes": "chuchu, cenoura, batata inglesa, tempero verde, sal"
+        },
+        {
+          "nome": "Maçã",
+          "categoria": "sobremesa",
+          "ingredientes": "maçã"
+        },
+        {
+          "nome": "Acelga e pepino",
+          "categoria": "salada"
+        },
+        {
+          "nome": "Vinagrete",
+          "categoria": "molho",
+          "ingredientes": "água, tomate, cebola, vinagre, tempero verde, sal"
+        }
+      ]
+    },
+    {
+      "dia": "QUINTA-FEIRA",
+      "data": "10/12/2026",
+      "itens": [
+        "Arroz parboilizado / Arroz integral / Feijão carioca",
+        "Iscas de frango ao molho de mostarda",
+        "COMPLEMENTO: Lentilha com legumes",
+        "Alface e rabanete ralado",
+        "Molho de mostarda",
+        "Laranja"
+      ],
+      "pratos": [
+        {
+          "nome": "Arroz parboilizado",
+          "categoria": "base",
+          "ingredientes": "arroz parboilizado, sal, óleo de soja"
         },
         {
           "nome": "Arroz integral",
@@ -168,22 +189,25 @@
         },
         {
           "nome": "Feijão carioca",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "feijão carioca, cebola, sal, tempero verde, óleo de soja, alho em pasta, orégano, louro"
         },
         {
-          "nome": "Frango ao curry",
+          "nome": "Iscas de frango ao molho de mostarda",
           "categoria": "carne"
         },
         {
-          "nome": "Brócolis cozido",
-          "categoria": "guarnicao"
+          "nome": "Lentilha com legumes",
+          "categoria": "guarnicao",
+          "ingredientes": "lentilha, cebola, chuchu, cenoura, batata doce, sal, óleo de soja, alho em pasta ,tempero verde"
         },
         {
-          "nome": "Maçã",
-          "categoria": "sobremesa"
+          "nome": "Laranja",
+          "categoria": "sobremesa",
+          "ingredientes": "laranja"
         },
         {
-          "nome": "Acelga e beterraba ralada",
+          "nome": "Alface e rabanete ralado",
           "categoria": "salada"
         },
         {
@@ -194,139 +218,161 @@
     },
     {
       "dia": "SEXTA-FEIRA",
-      "data": "04/12/2026",
+      "data": "11/12/2026",
       "itens": [
-        "Arroz parboilizado / Arroz integral / Feijão",
-        "Sobrecoxa de frango",
-        "COMPLEMENTO: Ratatouille",
-        "Agrião e rabanete ralado",
+        "Arroz parboilizado / Arroz integral / Feijão carioca",
+        "Carne assada de panela",
+        "COMPLEMENTO: Jardineira de legumes I",
+        "Agrião e beterraba ralada",
         "Molho de ervas",
-        "Laranja"
+        "Bombom"
       ],
       "pratos": [
         {
           "nome": "Arroz parboilizado",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "arroz parboilizado, sal, óleo de soja"
         },
         {
           "nome": "Arroz integral",
           "categoria": "base"
         },
         {
-          "nome": "Feijão",
-          "categoria": "base"
+          "nome": "Feijão carioca",
+          "categoria": "base",
+          "ingredientes": "feijão carioca, cebola, sal, tempero verde, óleo de soja, alho em pasta, orégano, louro"
         },
         {
-          "nome": "Sobrecoxa de frango",
-          "categoria": "carne"
+          "nome": "Carne assada de panela",
+          "categoria": "carne",
+          "ingredientes": "lagarto bovino (tatu), cebola, tomate, óleo de soja, tempero verde, alho em pasta, sal, pimenta do reino"
         },
         {
-          "nome": "Ratatouille",
-          "categoria": "guarnicao"
+          "nome": "Jardineira de legumes I",
+          "categoria": "guarnicao",
+          "ingredientes": "vagem, cenoura, batata inglesa, tempero verde, sal"
         },
         {
-          "nome": "Laranja",
-          "categoria": "sobremesa"
+          "nome": "Bombom",
+          "categoria": "sobremesa",
+          "alergenos": {
+            "gluten": true
+          },
+          "ingredientes": "bombom. Contém glúten e lactose."
         },
         {
-          "nome": "Agrião e rabanete ralado",
+          "nome": "Agrião e beterraba ralada",
           "categoria": "salada"
         },
         {
           "nome": "Molho de ervas",
-          "categoria": "molho"
+          "categoria": "molho",
+          "ingredientes": "água, cebola, vinagre, azeite de oliva, sal, sálvia, orégano, manjerona, manjericão"
         }
       ]
     },
     {
       "dia": "SÁBADO",
-      "data": "05/12/2026",
+      "data": "12/12/2026",
       "itens": [
         "Arroz parboilizado / Arroz integral /Feijão",
-        "Almôndegas ao molho vermelho",
-        "COMPLEMENTO: Polenta",
-        "Alface e repolho roxo",
+        "Sobrecoxa de frango com ervas",
+        "COMPLEMENTO: Aipim cozido",
+        "Acelga e salpicão",
         "Molho de mostarda",
-        "Iogurte"
+        "Maçã"
       ],
       "pratos": [
         {
           "nome": "Arroz parboilizado",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "arroz parboilizado, sal, óleo de soja"
         },
         {
           "nome": "Arroz integral",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "arroz integral, sal, óleo de soja"
         },
         {
           "nome": "Feijão",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "feijão preto, cebola, sal, óleo de soja, tempero verde, alho, orégano, louro"
         },
         {
-          "nome": "Almôndegas ao molho vermelho",
+          "nome": "Sobrecoxa de frango com ervas",
           "categoria": "carne"
         },
         {
-          "nome": "Polenta",
-          "categoria": "guarnicao"
+          "nome": "Aipim cozido",
+          "categoria": "guarnicao",
+          "ingredientes": "aipim, sal, tempero verde"
         },
         {
-          "nome": "Iogurte",
-          "categoria": "sobremesa"
+          "nome": "Maçã",
+          "categoria": "sobremesa",
+          "ingredientes": "maçã"
         },
         {
-          "nome": "Alface e repolho roxo",
+          "nome": "Acelga e salpicão",
           "categoria": "salada"
         },
         {
           "nome": "Molho de mostarda",
-          "categoria": "molho"
+          "categoria": "molho",
+          "ingredientes": "molho de mostarda, água, azeite de oliva, vinagre, tempero verde, alho em pasta, sal"
         }
       ]
     },
     {
       "dia": "DOMINGO",
-      "data": "06/12/2026",
+      "data": "13/12/2026",
       "itens": [
         "Arroz parboilizado / Arroz integral / Feijão",
-        "Bife acebolado",
-        "COMPLEMENTO: Mandioquinha",
-        "Vagem cozida",
+        "Filé de peixe ao molho de alcaparras",
+        "COMPLEMENTO: Ratatouille",
+        "Brócolis cozido",
         "Molho de ervas",
-        "Gelatina"
+        "Banana"
       ],
       "pratos": [
         {
           "nome": "Arroz parboilizado",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "arroz parboilizado, sal, óleo de soja"
         },
         {
           "nome": "Arroz integral",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "arroz integral, sal, óleo de soja"
         },
         {
           "nome": "Feijão",
-          "categoria": "base"
+          "categoria": "base",
+          "ingredientes": "feijão preto, cebola, sal, óleo de soja, tempero verde, alho, orégano, louro"
         },
         {
-          "nome": "Bife acebolado",
+          "nome": "Filé de peixe ao molho de alcaparras",
           "categoria": "carne"
         },
         {
-          "nome": "Mandioquinha",
-          "categoria": "guarnicao"
+          "nome": "Ratatouille",
+          "categoria": "guarnicao",
+          "ingredientes": "tomate, berinjela, aborbinha verde, cebola, pimentão, óleo de soja, sal, pimenta do reino"
         },
         {
-          "nome": "Gelatina",
-          "categoria": "sobremesa"
+          "nome": "Banana",
+          "categoria": "sobremesa",
+          "ingredientes": "banana"
         },
         {
-          "nome": "Vagem cozida",
-          "categoria": "salada"
+          "nome": "Brócolis cozido",
+          "categoria": "salada",
+          "ingredientes": "brócolis"
         },
         {
           "nome": "Molho de ervas",
-          "categoria": "molho"
+          "categoria": "molho",
+          "ingredientes": "água, cebola, vinagre, azeite de oliva, sal, sálvia, orégano, manjerona, manjericão"
         }
       ]
     }
@@ -335,7 +381,7 @@
     "almoco",
     "jantar"
   ],
-  "fonteUrl": "http://siteru.paginas.ufsc.br/files/2026/11/CARD%C3%81PIO-RESTAURANTE-UNIVERSIT%C3%81RIO-30.11-06.12.pdf",
+  "fonteUrl": "https://siteru.paginas.ufsc.br/files/2026/12/CARD%C3%81PIO-RESTAURANTE-UNIVERSIT%C3%81RIO-07-13.12.pdf",
   "versao": 2,
-  "atualizadoEm": "2026-12-03T16:48:23.103Z"
+  "atualizadoEm": "2026-12-08T03:27:29.462Z"
 }

@@ -1,20 +1,20 @@
 {
-  "diaInicial": "30/11/2026",
-  "diaFinal": "04/12/2026",
+  "diaInicial": "07/12/2026",
+  "diaFinal": "11/12/2026",
   "cardapio": [
     {
       "dia": "Segunda-feira",
-      "data": "30/11/2026",
+      "data": "07/12/2026",
       "itens": [
         "Mix de folhas",
-        "Beterraba",
+        "Cenoura",
         "Molho de ervas",
         "Arroz parboilizado",
         "Arroz integral",
         "Feijão",
         "Lentilha",
-        "Farofa de batata palha",
-        "Estrogonofe de frango",
+        "Farofa simples",
+        "Frango assado",
         "Laranja"
       ],
       "pratos": [
@@ -29,7 +29,7 @@
           "ingredientes": "Rúcula e alface"
         },
         {
-          "nome": "Beterraba",
+          "nome": "Cenoura",
           "categoria": "salada",
           "alergenos": {
             "gluten": false,
@@ -88,24 +88,24 @@
           "ingredientes": "Lentilha, água, óleo de soja, sal, páprica picante, cebola e cheiro verde"
         },
         {
-          "nome": "Farofa de batata palha",
+          "nome": "Farofa simples",
           "categoria": "guarnicao",
           "alergenos": {
             "gluten": false,
             "lacteos": false,
             "origemAnimal": false
           },
-          "ingredientes": "Farinha de mandioca, óleo de soja, colorau, páprica doce, páprica picante, batata palha industrializada e sal"
+          "ingredientes": "Farinha de mandioca, óleo de soja, colorau, páprica doce, páprica picante e sal"
         },
         {
-          "nome": "Estrogonofe de frango",
+          "nome": "Frango assado",
           "categoria": "carne",
           "alergenos": {
             "gluten": false,
-            "lacteos": true,
+            "lacteos": false,
             "origemAnimal": true
           },
-          "ingredientes": "Sassami de frango, óleo de soja, cebola, cheiro verde, creme de leite, páprica picante, chimichurri e sal"
+          "ingredientes": "Sobrecoxas de frango, chimichurri, páprica picante, páprica doce e sal"
         },
         {
           "nome": "Laranja",
@@ -120,22 +120,22 @@
     },
     {
       "dia": "Terça-feira",
-      "data": "01/12/2026",
+      "data": "08/12/2026",
       "itens": [
-        "Rúcula",
+        "Alface",
         "Pepino",
         "Molho de Mostarda",
         "Arroz parboilizado",
         "Arroz integral",
         "Feijão",
         "Proteína de soja refogada",
-        "Polenta",
-        "Suíno ensopado",
+        "Macarrão ao alho e óleo",
+        "Almôndegas ao molho escuro",
         "Maçã"
       ],
       "pratos": [
         {
-          "nome": "Rúcula",
+          "nome": "Alface",
           "categoria": "salada",
           "alergenos": {
             "gluten": false,
@@ -203,24 +203,24 @@
           "ingredientes": "Proteína texturizada de soja, cebola, cheiro verde, óleo de soja, chimichurri e sal"
         },
         {
-          "nome": "Polenta",
+          "nome": "Macarrão ao alho e óleo",
           "categoria": "guarnicao",
           "alergenos": {
-            "gluten": false,
-            "lacteos": false,
-            "origemAnimal": false
-          },
-          "ingredientes": "Farinha de milho, óleo de soja, caldo de legumes em pó, salsão e sal"
-        },
-        {
-          "nome": "Suíno ensopado",
-          "categoria": "carne",
-          "alergenos": {
-            "gluten": false,
+            "gluten": true,
             "lacteos": false,
             "origemAnimal": true
           },
-          "ingredientes": "Pernil suíno sem pele e sem osso, chimichurri, páprica picante, páprica doce, óleo de soja, cebola, colorau, extrato de tomate e sal"
+          "ingredientes": "Macarrão de sêmola com ovos, alho, óleo de soja e sal"
+        },
+        {
+          "nome": "Almôndegas ao molho escuro",
+          "categoria": "carne",
+          "alergenos": {
+            "gluten": true,
+            "lacteos": false,
+            "origemAnimal": true
+          },
+          "ingredientes": "Almôndega pré pronta (Carne bovina, água, gordura bovina, proteína de soja, carne de frango, cebola, farinha de rosca, sal, glutamato monossódico, açúcar e aromatizante natural) óleo de soja, cebola, tomate, extrato de tomate, cheiro verde, pimenta calabresa e sal"
         },
         {
           "nome": "Maçã",
@@ -235,22 +235,22 @@
     },
     {
       "dia": "Quarta-feira",
-      "data": "02/12/2026",
+      "data": "09/12/2026",
       "itens": [
-        "Alface",
-        "Rabanete",
+        "Rúcula",
+        "Tabule",
         "Molho de shoyu",
         "Arroz parboilizado",
         "Arroz integral",
         "Feijão",
         "Ervilha",
-        "Farofa de biju com cebola",
+        "Batata baby",
         "Frango assado",
-        "Laranja"
+        "Banana"
       ],
       "pratos": [
         {
-          "nome": "Alface",
+          "nome": "Rúcula",
           "categoria": "salada",
           "alergenos": {
             "gluten": false,
@@ -259,13 +259,14 @@
           }
         },
         {
-          "nome": "Rabanete",
+          "nome": "Tabule",
           "categoria": "salada",
           "alergenos": {
-            "gluten": false,
+            "gluten": true,
             "lacteos": false,
             "origemAnimal": false
-          }
+          },
+          "ingredientes": "Farinha de trigo para quibe, cebola, pepino, cenoura, hortelã fresca, limão e sal"
         },
         {
           "nome": "Molho de shoyu",
@@ -318,14 +319,14 @@
           "ingredientes": "Ervilha partida, água, óleo de soja, sal, cheiro verde, cebola e curry"
         },
         {
-          "nome": "Farofa de biju com cebola",
+          "nome": "Batata baby",
           "categoria": "guarnicao",
           "alergenos": {
             "gluten": false,
             "lacteos": false,
             "origemAnimal": false
           },
-          "ingredientes": "Farinha de milho biju, cebola, óleo vegetal e sal"
+          "ingredientes": "Batata inglesa, óleo de soja, açafrão, alecrim fresco e sal"
         },
         {
           "nome": "Frango assado",
@@ -335,10 +336,10 @@
             "lacteos": false,
             "origemAnimal": true
           },
-          "ingredientes": "Coxas de frango, chimichurri, páprica picante, páprica doce e sal"
+          "ingredientes": "Sobrecoxas de frango, chimichurri, páprica picante, páprica doce e sal"
         },
         {
-          "nome": "Laranja",
+          "nome": "Banana",
           "categoria": "sobremesa",
           "alergenos": {
             "gluten": false,
@@ -350,7 +351,7 @@
     },
     {
       "dia": "Quinta-feira",
-      "data": "03/12/2026",
+      "data": "10/12/2026",
       "itens": [
         "Mix de folhas",
         "Cenoura",
@@ -359,9 +360,9 @@
         "Arroz integral",
         "Feijão",
         "Lentilha",
-        "Macarrão ao pesto",
-        "Mix de carnes",
-        "Banana"
+        "Macarrão ao pesto de ricota",
+        "Suíno ao barbecue",
+        "Laranja"
       ],
       "pratos": [
         {
@@ -434,7 +435,7 @@
           "ingredientes": "Lentilha, água, óleo de soja, sal, páprica picante, cheiro verde, cebola e tomate"
         },
         {
-          "nome": "Macarrão ao pesto",
+          "nome": "Macarrão ao pesto de ricota",
           "categoria": "guarnicao",
           "alergenos": {
             "gluten": true,
@@ -444,17 +445,17 @@
           "ingredientes": "Macarrão de sêmola com ovos, ricota, óleo de soja, manjericão fresco, sal e pimenta"
         },
         {
-          "nome": "Mix de carnes",
-          "categoria": "guarnicao",
+          "nome": "Suíno ao barbecue",
+          "categoria": "carne",
           "alergenos": {
             "gluten": false,
             "lacteos": false,
             "origemAnimal": true
           },
-          "ingredientes": "Frango, carne suína, linguiça, cebola, cenoura, espinafre, chimichurri, pimenta calabresa, páprica defumada e sal"
+          "ingredientes": "Carne suína, óleo de soja, cebola, extrato de tomate, shoyu, barbecue industrializado, pimenta calabresa e sal"
         },
         {
-          "nome": "Banana",
+          "nome": "Laranja",
           "categoria": "sobremesa",
           "alergenos": {
             "gluten": false,
@@ -466,22 +467,22 @@
     },
     {
       "dia": "Sexta-feira",
-      "data": "04/12/2026",
+      "data": "11/12/2026",
       "itens": [
-        "Repolho",
+        "Alface",
         "Beterraba",
         "Molho de ervas",
         "Arroz parboilizado",
         "Arroz integral",
         "Feijão",
         "Mix de grãos",
-        "Abobrinha refogada",
-        "Bisteca ao barbecue",
-        "Laranja"
+        "Farofa de biju com espinafre",
+        "Frango ao molho de laranja",
+        "Maçã"
       ],
       "pratos": [
         {
-          "nome": "Repolho",
+          "nome": "Alface",
           "categoria": "salada",
           "alergenos": {
             "gluten": false,
@@ -549,27 +550,27 @@
           "ingredientes": "Grão de bico, trigo em grãos, ervilha, milho, cebola, cheiro verde, óleo de soja e sal"
         },
         {
-          "nome": "Abobrinha refogada",
+          "nome": "Farofa de biju com espinafre",
           "categoria": "guarnicao",
           "alergenos": {
             "gluten": false,
             "lacteos": false,
             "origemAnimal": false
           },
-          "ingredientes": "Abobrinha verde, óleo de soja, cebola, cheiro verde, pimenta preta e sal"
+          "ingredientes": "Farinha de milho biju, cebola, espinafre, óleo de soja, curry e sal"
         },
         {
-          "nome": "Bisteca ao barbecue",
+          "nome": "Frango ao molho de laranja",
           "categoria": "carne",
           "alergenos": {
             "gluten": false,
             "lacteos": false,
             "origemAnimal": true
           },
-          "ingredientes": "Bisteca suína, óleo de soja, shoyu, barbecue industrializado, pimenta calabresa e sal"
+          "ingredientes": "Cortes de frango desossado, sal, pimenta calabresa, chimichurri, páprica doce, laranja pera, alho, cebola e açúcar"
         },
         {
-          "nome": "Laranja",
+          "nome": "Maçã",
           "categoria": "sobremesa",
           "alergenos": {
             "gluten": false,
@@ -590,7 +591,7 @@
       "itens": []
     }
   ],
-  "fonteUrl": "http://siteru.paginas.ufsc.br/files/2026/11/Card%C3%A1pio-CCA-de-30.11-a-04.12.2026.pdf",
+  "fonteUrl": "https://siteru.paginas.ufsc.br/files/2026/12/Card%C3%A1pio-CCA-de-07-a-11.12.2026.pdf",
   "versao": 2,
-  "atualizadoEm": "2026-12-03T16:48:21.539Z"
+  "atualizadoEm": "2026-12-08T03:27:29.912Z"
 }

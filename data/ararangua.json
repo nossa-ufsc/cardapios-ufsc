@@ -1,14 +1,17 @@
 {
-  "diaInicial": "30/11/2026",
-  "diaFinal": "06/12/2026",
+  "diaInicial": "07/12/2026",
+  "diaFinal": "13/12/2026",
   "cardapio": [
     {
       "dia": "SEGUNDA-FEIRA",
-      "data": "30/11/2026",
+      "data": "07/12/2026",
       "itens": [
-        "Arroz branco Arroz integral Feijão Proteína vegetal Proteína vegetal",
-        "MACARRÃO AO MOLHO TRADICIONAL POMODORO",
-        "FRUTA"
+        "Arroz branco",
+        "Arroz integral",
+        "Feijão",
+        "Proteína vegetal Proteína vegetal",
+        "FRICASSÊ DE LOMBO SUÍNO AO MOLHO ORIENTAL COM BATATA PALHA",
+        "MACARRÃO AO ALHO E ÓLEO"
       ],
       "pratos": [
         {
@@ -32,85 +35,50 @@
           "categoria": "vegetariano"
         },
         {
-          "nome": "MACARRÃO AO MOLHO TRADICIONAL POMODORO",
+          "nome": "FRICASSÊ DE LOMBO SUÍNO AO MOLHO ORIENTAL COM BATATA",
           "categoria": "carne",
           "alergenos": {
-            "lacteos": false,
-            "gluten": true
+            "lacteos": false
           }
         },
         {
-          "nome": "2 opções",
-          "categoria": "salada"
-        },
-        {
-          "nome": "FRUTA",
-          "categoria": "guarnicao"
-        }
-      ]
-    },
-    {
-      "dia": "TERÇA-FEIRA",
-      "data": "01/12/2026",
-      "itens": [
-        "Arroz branco Arroz integral Feijão Proteína vegetal",
-        "LASANHA À BOLONHESA MOLHO BRANCO",
-        "FAROFA MACARRÃO AO",
-        "SOBREMESA"
-      ],
-      "pratos": [
-        {
-          "nome": "Arroz branco",
-          "categoria": "base"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "base"
-        },
-        {
-          "nome": "Feijão",
-          "categoria": "base"
-        },
-        {
-          "nome": "Proteína vegetal",
-          "categoria": "vegetariano"
-        },
-        {
-          "nome": "LASANHA À BOLONHESA MOLHO BRANCO",
-          "categoria": "carne",
+          "nome": "PALHA",
+          "categoria": "guarnicao",
           "alergenos": {
-            "lacteos": true,
-            "gluten": false
+            "gluten": false,
+            "lacteos": true
           }
         },
         {
-          "nome": "FAROFA MACARRÃO AO",
+          "nome": "MACARRÃO AO ALHO E ÓLEO",
           "categoria": "guarnicao",
           "alergenos": {
             "lacteos": false,
             "gluten": true,
             "origemAnimal": false
-          }
+          },
+          "ingredientes": "MACARRÃO, ALHO, ÓLEO E TEMPEROS NATURAIS."
         },
         {
           "nome": "2 opções",
           "categoria": "salada"
         },
         {
-          "nome": "SOBREMESA",
-          "categoria": "outro"
+          "nome": "1 opção",
+          "categoria": "sobremesa"
         }
       ]
     },
     {
-      "dia": "QUARTA-FEIRA",
-      "data": "02/12/2026",
+      "dia": "TERÇA-FEIRA",
+      "data": "08/12/2026",
       "itens": [
-        "Arroz branco Arroz integral Feijão Proteína vegetal",
-        "FRANGO GRELHADO AO",
-        "REGADO DE ERVILHAS",
-        "PIRÃO DE PEIXE MOLHO PESTO",
-        "FRUTA"
+        "Arroz branco",
+        "Arroz integral",
+        "Feijão",
+        "Proteína vegetal",
+        "FILÉ DE FRANGO",
+        "MORANGA MACARRÃO AO QUIBEBE MOLHO BRANCO CONTÉMLÁCTEOS: SIM"
       ],
       "pratos": [
         {
@@ -130,32 +98,19 @@
           "categoria": "vegetariano"
         },
         {
-          "nome": "FRANGO GRELHADO AO",
-          "categoria": "carne",
-          "alergenos": {
-            "lacteos": false
-          },
-          "ingredientes": "FILÉ DE PEITO DE FRANGO, MOLHO BRANCO, ERVILHAS E TEMPEROS NATURAIS."
-        },
-        {
-          "nome": "REGADO DE",
-          "categoria": "guarnicao",
-          "alergenos": {
-            "gluten": true
-          },
-          "ingredientes": "FILÉ DE PEITO DE FRANGO, MOLHO BRANCO, ERVILHAS E TEMPEROS NATURAIS."
-        },
-        {
-          "nome": "ERVILHAS",
-          "categoria": "vegetariano",
-          "ingredientes": "FILÉ DE PEITO DE FRANGO, MOLHO BRANCO, ERVILHAS E TEMPEROS NATURAIS."
-        },
-        {
-          "nome": "PIRÃO DE PEIXE MOLHO PESTO",
+          "nome": "FILÉ DE FRANGO",
           "categoria": "carne",
           "alergenos": {
             "lacteos": false,
             "gluten": false
+          },
+          "ingredientes": "PEITO DE FRANGO, CEBOLA E TEMPEROS NATURAIS."
+        },
+        {
+          "nome": "MORANGA MACARRÃO AO QUIBEBE MOLHO BRANCO CONTÉMLÁCTEOS: SIM",
+          "categoria": "guarnicao",
+          "alergenos": {
+            "gluten": true
           }
         },
         {
@@ -163,20 +118,129 @@
           "categoria": "salada"
         },
         {
-          "nome": "FRUTA",
+          "nome": "1 opção",
+          "categoria": "sobremesa"
+        }
+      ]
+    },
+    {
+      "dia": "QUARTA-FEIRA",
+      "data": "09/12/2026",
+      "itens": [
+        "Arroz branco",
+        "Arroz integral",
+        "Feijão",
+        "Proteína vegetal",
+        "GRELHADO ACEBOLADO"
+      ],
+      "pratos": [
+        {
+          "nome": "Arroz branco",
+          "categoria": "base"
+        },
+        {
+          "nome": "Arroz integral",
+          "categoria": "base"
+        },
+        {
+          "nome": "Feijão",
+          "categoria": "base"
+        },
+        {
+          "nome": "Proteína vegetal",
+          "categoria": "vegetariano"
+        },
+        {
+          "nome": "GRELHADO ACEBOLADO",
+          "categoria": "carne",
+          "alergenos": {
+            "lacteos": false,
+            "gluten": false,
+            "origemAnimal": true
+          },
+          "ingredientes": "PEITO DE FRANGO, CEBOLA E TEMPEROS NATURAIS."
+        },
+        {
+          "nome": "2 opções",
+          "categoria": "salada"
+        },
+        {
+          "nome": "1 opção",
           "categoria": "sobremesa"
         }
       ]
     },
     {
       "dia": "QUINTA-FEIRA",
-      "data": "03/12/2026",
+      "data": "10/12/2026",
       "itens": [
-        "Arroz branco Arroz integral Arroz integral Feijão Proteína vegetal",
-        "PEIXE À FRANGO À MODA MILANESA",
-        "SOBREMESA"
+        "Arroz branco",
+        "Arroz integral",
+        "Feijão",
+        "Proteína vegetal",
+        "CARNE DE GALINHADA À PANELA MODA DA CASA",
+        "POLENTA MACARRÃO AO TRADICIONAL"
       ],
       "pratos": [
+        {
+          "nome": "Arroz branco",
+          "categoria": "base"
+        },
+        {
+          "nome": "Arroz integral",
+          "categoria": "base"
+        },
+        {
+          "nome": "Feijão",
+          "categoria": "base"
+        },
+        {
+          "nome": "Proteína vegetal",
+          "categoria": "vegetariano"
+        },
+        {
+          "nome": "CARNE DE GALINHADA À PANELA MODA DA CASA",
+          "categoria": "carne",
+          "alergenos": {
+            "lacteos": false,
+            "gluten": false
+          }
+        },
+        {
+          "nome": "POLENTA MACARRÃO AO TRADICIONAL",
+          "categoria": "guarnicao",
+          "alergenos": {
+            "lacteos": false,
+            "gluten": true
+          }
+        },
+        {
+          "nome": "2 opções",
+          "categoria": "salada"
+        },
+        {
+          "nome": "1 opção",
+          "categoria": "sobremesa"
+        }
+      ]
+    },
+    {
+      "dia": "SEXTA-FEIRA",
+      "data": "11/12/2026",
+      "itens": [
+        "Arroz branco Arroz branco",
+        "Arroz integral Arroz integral",
+        "Feijão",
+        "Proteína vegetal",
+        "CHULETA NA CHAPA COM",
+        "TRADICIONAL",
+        "FAROFA COM PESTO"
+      ],
+      "pratos": [
+        {
+          "nome": "Arroz branco",
+          "categoria": "base"
+        },
         {
           "nome": "Arroz branco",
           "categoria": "base"
@@ -198,10 +262,24 @@
           "categoria": "vegetariano"
         },
         {
-          "nome": "PEIXE À FRANGO À MODA MILANESA",
+          "nome": "CHULETA NA CHAPA COM",
           "categoria": "carne",
+          "ingredientes": "CHULETA SUÍNA E TEMPEROS NATURAIS."
+        },
+        {
+          "nome": "TRADICIONAL",
+          "categoria": "guarnicao",
           "alergenos": {
-            "lacteos": true,
+            "lacteos": false,
+            "gluten": false
+          },
+          "ingredientes": "FEIJÃO, CALABRESA, BACON, COSTELINHA DE PORCO E TEMPEROS NATURAIS."
+        },
+        {
+          "nome": "FAROFA COM PESTO",
+          "categoria": "guarnicao",
+          "alergenos": {
+            "lacteos": false,
             "gluten": false,
             "origemAnimal": true
           }
@@ -211,75 +289,22 @@
           "categoria": "salada"
         },
         {
-          "nome": "SOBREMESA",
-          "categoria": "guarnicao"
-        }
-      ]
-    },
-    {
-      "dia": "SEXTA-FEIRA",
-      "data": "04/12/2026",
-      "itens": [
-        "Arroz branco Arroz branco Arroz integral Feijão Proteína vegetal",
-        "ALMÔNDEGAS CAIPIRA AO MOLHO POMODORO",
-        "REPOLHO REFOGADO TRADICIONAL",
-        "FRUTA SOBREMESA"
-      ],
-      "pratos": [
-        {
-          "nome": "Arroz branco",
-          "categoria": "base"
-        },
-        {
-          "nome": "Arroz branco",
-          "categoria": "base"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "base"
-        },
-        {
-          "nome": "Feijão",
-          "categoria": "base"
-        },
-        {
-          "nome": "Proteína vegetal",
-          "categoria": "vegetariano"
-        },
-        {
-          "nome": "ALMÔNDEGAS CAIPIRA AO MOLHO POMODORO",
-          "categoria": "carne",
-          "alergenos": {
-            "lacteos": false,
-            "gluten": true
-          }
-        },
-        {
-          "nome": "REPOLHO REFOGADO TRADICIONAL",
-          "categoria": "guarnicao",
-          "alergenos": {
-            "lacteos": false,
-            "gluten": false,
-            "origemAnimal": false
-          }
-        },
-        {
-          "nome": "2 opções",
-          "categoria": "salada"
-        },
-        {
-          "nome": "FRUTA SOBREMESA",
+          "nome": "1 opção",
           "categoria": "sobremesa"
         }
       ]
     },
     {
       "dia": "SÁBADO",
-      "data": "05/12/2026",
+      "data": "12/12/2026",
       "itens": [
-        "Arroz branco Arroz integral Feijão Proteína vegetal",
-        "STROGONOFF DE",
-        "POLENTA MACARRÃO AO ALHO E ÓLEO"
+        "Arroz branco",
+        "Arroz integral",
+        "Feijão",
+        "Proteína vegetal",
+        "ISCA DE FRANGO",
+        "ERVAS / FEIJOADA",
+        "MACARRÃO COUVE COM ERVAS"
       ],
       "pratos": [
         {
@@ -299,36 +324,38 @@
           "categoria": "vegetariano"
         },
         {
-          "nome": "STROGONOFF DE",
+          "nome": "ISCA DE FRANGO ERVAS / FEIJOADA",
           "categoria": "carne",
           "alergenos": {
-            "lacteos": true,
+            "lacteos": false,
             "gluten": false
-          },
-          "ingredientes": "PEITO DE FRANGO, CREME DE LEITE, REQUEIJÃO E TEMPEROS NATURAIS."
+          }
         },
         {
-          "nome": "POLENTA MACARRÃO AO ALHO E ÓLEO",
+          "nome": "MACARRÃO COUVE COM ERVAS",
           "categoria": "guarnicao",
           "alergenos": {
             "lacteos": false,
-            "gluten": true,
-            "origemAnimal": false
+            "gluten": true
           }
         },
         {
           "nome": "2 opções",
           "categoria": "salada"
+        },
+        {
+          "nome": "1 opção",
+          "categoria": "sobremesa"
         }
       ]
     },
     {
       "dia": "DOMINGO",
-      "data": "06/12/2026",
+      "data": "13/12/2026",
       "itens": [
         "Feijão",
-        "FRANGO CREMOSO",
-        "FRUTA"
+        "À MODA CHINESA",
+        "FINAS"
       ],
       "pratos": [
         {
@@ -336,21 +363,32 @@
           "categoria": "base"
         },
         {
-          "nome": "FRANGO CREMOSO",
-          "categoria": "carne"
+          "nome": "À MODA CHINESA",
+          "categoria": "carne",
+          "alergenos": {
+            "origemAnimal": true
+          },
+          "ingredientes": "PEITO DE FRANGO, TOMATE, CEBOLA, MOLHO SHOYU E TEMPEROS NATURAIS."
+        },
+        {
+          "nome": "FINAS",
+          "categoria": "guarnicao",
+          "alergenos": {
+            "origemAnimal": true
+          }
         },
         {
           "nome": "2 opções",
           "categoria": "salada"
         },
         {
-          "nome": "FRUTA",
-          "categoria": "guarnicao"
+          "nome": "1 opção",
+          "categoria": "sobremesa"
         }
       ]
     }
   ],
-  "fonteUrl": "https://ara.ufsc.br/files/2024/07/CARD%C3%81PIO-30-NOVEMBRO-A-06-DEZEMBRO.pdf",
+  "fonteUrl": "https://ara.ufsc.br/files/2024/07/CARD%C3%81PIO-07-A-13-DEZEMBRO.pdf",
   "versao": 2,
-  "atualizadoEm": "2026-12-03T16:48:20.282Z"
+  "atualizadoEm": "2026-12-08T03:27:21.378Z"
 }
