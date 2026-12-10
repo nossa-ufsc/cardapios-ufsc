@@ -72,7 +72,7 @@
       "dia": "TERÇA",
       "data": "8/12/2026",
       "itens": [
-        "Salada de cenoura cozida",
+        "Salada de cenoura ralada",
         "Salada Mix de folhas",
         "Molho rosê",
         "Arroz Parboilizado",
@@ -93,7 +93,7 @@
       ],
       "pratos": [
         {
-          "nome": "Salada de cenoura cozida",
+          "nome": "Salada de cenoura ralada",
           "categoria": "salada"
         },
         {
@@ -138,7 +138,7 @@
       "dia": "QUARTA",
       "data": "9/12/2026",
       "itens": [
-        "Macarronese",
+        "Salada de Beterraba ralada",
         "Salada de acelga",
         "Molho de mostarda",
         "Arroz Parboilizado",
@@ -159,8 +159,8 @@
       ],
       "pratos": [
         {
-          "nome": "Macarronese",
-          "categoria": "outro"
+          "nome": "Salada de Beterraba ralada",
+          "categoria": "salada"
         },
         {
           "nome": "Salada de acelga",
@@ -204,7 +204,7 @@
       "dia": "QUINTA",
       "data": "10/12/2026",
       "itens": [
-        "Salada de tabule",
+        "Salada de pepino",
         "Salada de repolho colorido",
         "Molho rosê",
         "Arroz Parboilizado",
@@ -212,7 +212,7 @@
         "Feijão Vermelho",
         "Batata Souté",
         "Feijão branco",
-        "Carne moída com legumes",
+        "Carne moída com Abóbora Cabutiá",
         "Docinho"
       ],
       "cafe": [
@@ -225,7 +225,7 @@
       ],
       "pratos": [
         {
-          "nome": "Salada de tabule",
+          "nome": "Salada de pepino",
           "categoria": "salada"
         },
         {
@@ -257,7 +257,7 @@
           "categoria": "vegetariano"
         },
         {
-          "nome": "Carne moída com legumes",
+          "nome": "Carne moída com Abóbora Cabutiá",
           "categoria": "carne"
         },
         {
@@ -336,7 +336,7 @@
       "dia": "SÁBADO",
       "data": "12/12/2026",
       "itens": [
-        "Salada de beterraba ralada",
+        "Salada de beterraba cozida",
         "Salada de repolho roxo",
         "Molho de limão",
         "Arroz Parboilizado",
@@ -349,7 +349,7 @@
       ],
       "pratos": [
         {
-          "nome": "Salada de beterraba ralada",
+          "nome": "Salada de beterraba cozida",
           "categoria": "salada"
         },
         {
@@ -394,7 +394,7 @@
       "dia": "DOMINGO",
       "data": "13/12/2026",
       "itens": [
-        "Salada mix de legumes",
+        "Salada de cenoura ralada",
         "Salada de acelga",
         "Molho verde",
         "Arroz Parboilizado",
@@ -407,7 +407,7 @@
       ],
       "pratos": [
         {
-          "nome": "Salada mix de legumes",
+          "nome": "Salada de cenoura ralada",
           "categoria": "salada"
         },
         {
@@ -453,7 +453,7 @@
     "almoco",
     "jantar"
   ],
-  "fonteUrl": "https://rujve.paginas.ufsc.br/files/2026/11/CARD%C3%81PIO-SERVEBEM-RU-JOINVILLE-07-%C3%80-13-DE-DEZ.pdf",
+  "fonteUrl": "https://rujve.paginas.ufsc.br/files/2026/12/CARD%C3%81PIO-SERVEBEM-RU-JOINVILLE-07-%C3%80-13-DE-DEZ.pdf",
   "versao": 2,
-  "atualizadoEm": "2026-12-08T03:50:12.562Z"
+  "atualizadoEm": "2026-12-10T04:59:13.068Z"
 }
