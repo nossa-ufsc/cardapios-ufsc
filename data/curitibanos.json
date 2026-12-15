@@ -1,33 +1,33 @@
 {
-  "diaInicial": "23/11/2026",
-  "diaFinal": "29/11/2026",
+  "diaInicial": "14/12/2026",
+  "diaFinal": "19/12/2026",
   "cardapio": [
     {
       "dia": "Segunda feira",
-      "data": "23/11/2026",
+      "data": "14/12/2026",
       "itens": [
-        "Folhas",
-        "Mix legum",
-        "Fruta",
+        "Mix salada",
+        "Do dia",
+        "Elaborada ou Fruta",
         "Arroz",
         "Arroz integral",
         "Feijão vermelho",
         "Farofa",
-        "Espaguete a primavera",
-        "Sassami na Chapa ao molho mostarda",
-        "Lentilha colorida"
+        "Batata Palha",
+        "Fricasse de frango",
+        "Pts bolinho"
       ],
       "pratos": [
         {
-          "nome": "Folhas",
+          "nome": "Mix salada",
           "categoria": "salada"
         },
         {
-          "nome": "Mix legum",
+          "nome": "Do dia",
           "categoria": "salada"
         },
         {
-          "nome": "Fruta",
+          "nome": "Elaborada ou Fruta",
           "categoria": "sobremesa"
         },
         {
@@ -47,45 +47,46 @@
           "categoria": "guarnicao"
         },
         {
-          "nome": "Espaguete a primavera",
+          "nome": "Batata Palha",
           "categoria": "guarnicao"
         },
         {
-          "nome": "Sassami na Chapa ao molho mostarda",
+          "nome": "Fricasse de frango",
           "categoria": "carne"
         },
         {
-          "nome": "Lentilha colorida",
+          "nome": "Pts bolinho",
           "categoria": "vegetariano"
         }
       ]
     },
     {
       "dia": "Terça feira",
-      "data": "24/11/2026",
+      "data": "15/12/2026",
       "itens": [
-        "Mix",
-        "Repolho salpicão",
-        "Preparada",
+        "Folhas cruas",
+        "Legumes cozido",
+        "Fruta",
         "Arroz",
         "Arroz integral",
         "Feijão preto",
         "Farofa",
-        "Batata doce dourada",
-        "Lombo Suíno na assado ao m ervas",
-        "Grao de bico bolinho"
+        "Espaguete ao molho",
+        "Moída ao",
+        "Pomodoro",
+        "Ovo Cozido"
       ],
       "pratos": [
         {
-          "nome": "Mix",
+          "nome": "Folhas cruas",
           "categoria": "salada"
         },
         {
-          "nome": "Repolho salpicão",
+          "nome": "Legumes cozido",
           "categoria": "salada"
         },
         {
-          "nome": "Preparada",
+          "nome": "Fruta",
           "categoria": "sobremesa"
         },
         {
@@ -105,37 +106,39 @@
           "categoria": "guarnicao"
         },
         {
-          "nome": "Batata doce dourada",
+          "nome": "Espaguete ao molho",
           "categoria": "guarnicao"
         },
         {
-          "nome": "Lombo Suíno na assado ao m ervas",
+          "nome": "Moída ao Pomodoro",
           "categoria": "carne"
         },
         {
-          "nome": "Grao de bico bolinho",
+          "nome": "Ovo Cozido",
           "categoria": "vegetariano"
         }
       ]
     },
     {
       "dia": "Quarta feira",
-      "data": "25/11/2026",
+      "data": "16/12/2026",
       "itens": [
-        "Folhas",
+        "Salada Crocante",
         "Tabule",
-        "Preparada",
+        "Fruta ou Elaborada",
         "Arroz",
         "Arroz integral",
-        "Feijão preto",
+        "Feijão carioca",
         "Farofa",
-        "Polenta",
-        "Peixe empanado",
-        "Lentilha Farofa"
+        "Creme de milho",
+        "Frango caipira",
+        "(sobrecoxa )",
+        "Panqueca",
+        "Proteína"
       ],
       "pratos": [
         {
-          "nome": "Folhas",
+          "nome": "Salada Crocante",
           "categoria": "salada"
         },
         {
@@ -143,7 +146,128 @@
           "categoria": "salada"
         },
         {
-          "nome": "Preparada",
+          "nome": "Fruta ou Elaborada",
+          "categoria": "sobremesa"
+        },
+        {
+          "nome": "Arroz",
+          "categoria": "base"
+        },
+        {
+          "nome": "Arroz integral",
+          "categoria": "base"
+        },
+        {
+          "nome": "Feijão carioca",
+          "categoria": "base"
+        },
+        {
+          "nome": "Farofa",
+          "categoria": "guarnicao"
+        },
+        {
+          "nome": "Creme de milho",
+          "categoria": "carne"
+        },
+        {
+          "nome": "Frango caipira (sobrecoxa )",
+          "categoria": "carne"
+        },
+        {
+          "nome": "Panqueca Proteína",
+          "categoria": "vegetariano"
+        }
+      ]
+    },
+    {
+      "dia": "Quinta feira",
+      "data": "17/12/2026",
+      "itens": [
+        "Folhas",
+        "Mix legumes",
+        "Elaborada",
+        "Arroz",
+        "Arroz integral",
+        "Feijão vermelho",
+        "Farofa",
+        "Moranga",
+        "Caramelizada",
+        "Suíno na chapa",
+        "Legumes Lentilha"
+      ],
+      "pratos": [
+        {
+          "nome": "Folhas",
+          "categoria": "salada"
+        },
+        {
+          "nome": "Mix legumes",
+          "categoria": "salada"
+        },
+        {
+          "nome": "Elaborada",
+          "categoria": "sobremesa"
+        },
+        {
+          "nome": "Arroz",
+          "categoria": "base"
+        },
+        {
+          "nome": "Arroz integral",
+          "categoria": "base"
+        },
+        {
+          "nome": "Feijão vermelho",
+          "categoria": "base"
+        },
+        {
+          "nome": "Farofa",
+          "categoria": "guarnicao"
+        },
+        {
+          "nome": "Moranga",
+          "categoria": "guarnicao"
+        },
+        {
+          "nome": "Caramelizada",
+          "categoria": "guarnicao"
+        },
+        {
+          "nome": "Suíno na chapa",
+          "categoria": "carne"
+        },
+        {
+          "nome": "Legumes Lentilha",
+          "categoria": "vegetariano"
+        }
+      ]
+    },
+    {
+      "dia": "Sexta feira",
+      "data": "18/12/2026",
+      "itens": [
+        "Legumes",
+        "Vinagrete",
+        "Elaborada",
+        "Arroz",
+        "Arroz integral",
+        "Feijão preto",
+        "Farofa",
+        "Bolinho de Arroz",
+        "Entrevero",
+        "Grão de bico bolinho"
+      ],
+      "pratos": [
+        {
+          "nome": "Legumes",
+          "categoria": "salada"
+        },
+        {
+          "nome": "Vinagrete",
+          "categoria": "salada"
+        },
+        {
+          "nome": "Elaborada",
           "categoria": "sobremesa"
         },
         {
@@ -163,242 +287,35 @@
           "categoria": "guarnicao"
         },
         {
-          "nome": "Polenta",
-          "categoria": "carne"
-        },
-        {
-          "nome": "Peixe empanado",
-          "categoria": "carne"
-        },
-        {
-          "nome": "Lentilha Farofa",
-          "categoria": "vegetariano"
-        }
-      ]
-    },
-    {
-      "dia": "Quinta feira",
-      "data": "26/11/2026",
-      "itens": [
-        "Vinagrete",
-        "Folhas",
-        "Arroz",
-        "Arroz integral",
-        "Feijão preto",
-        "Farofa",
-        "Purê de Mandioca",
-        "Linguicinha à",
-        "Pizzaiolo",
-        "Panqueca de proteína"
-      ],
-      "pratos": [
-        {
-          "nome": "Vinagrete",
-          "categoria": "salada"
-        },
-        {
-          "nome": "Folhas",
-          "categoria": "salada"
-        },
-        {
-          "nome": "Arroz",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Feijão preto",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Farofa",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Purê de Mandioca",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Linguicinha à Pizzaiolo",
-          "categoria": "carne"
-        },
-        {
-          "nome": "Panqueca de proteína",
-          "categoria": "vegetariano"
-        }
-      ]
-    },
-    {
-      "dia": "Sexta feira",
-      "data": "27/11/2026",
-      "itens": [
-        "Mix",
-        "Folhas",
-        "Arroz",
-        "Arroz integral",
-        "Feijão preto",
-        "Farofa",
-        "Macarrão na",
-        "Manteiga",
-        "Sobrecoxa ao molho",
-        "Omelete colorida"
-      ],
-      "pratos": [
-        {
-          "nome": "Mix",
-          "categoria": "salada"
-        },
-        {
-          "nome": "Folhas",
-          "categoria": "salada"
-        },
-        {
-          "nome": "Arroz",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Feijão preto",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Farofa",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Macarrão na",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Manteiga",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Sobrecoxa ao molho",
-          "categoria": "carne"
-        },
-        {
-          "nome": "Omelete colorida",
-          "categoria": "vegetariano"
-        }
-      ]
-    },
-    {
-      "dia": "Sábado",
-      "data": "28/11/2026",
-      "itens": [
-        "Folhas",
-        "Folhas",
-        "Arroz",
-        "Arroz integral",
-        "Feijão preto",
-        "Farofa",
-        "Quirera Cremosa",
-        "Carne assada",
-        "Grão de bico molho"
-      ],
-      "pratos": [
-        {
-          "nome": "Folhas",
-          "categoria": "salada"
-        },
-        {
-          "nome": "Folhas",
-          "categoria": "salada"
-        },
-        {
-          "nome": "Arroz",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Feijão preto",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Farofa",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Quirera Cremosa",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Carne assada",
-          "categoria": "carne"
-        },
-        {
-          "nome": "Grão de bico molho",
-          "categoria": "vegetariano"
-        }
-      ]
-    },
-    {
-      "dia": "Domingo",
-      "data": "29/11/2026",
-      "itens": [
-        "Do dia",
-        "Salpicão",
-        "Arroz",
-        "Arroz integral",
-        "Feijão preto",
-        "Farofa",
-        "Panqueca",
-        "Entrevero lentilha com legumes"
-      ],
-      "pratos": [
-        {
-          "nome": "Do dia",
-          "categoria": "salada"
-        },
-        {
-          "nome": "Salpicão",
-          "categoria": "salada"
-        },
-        {
-          "nome": "Arroz",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Arroz integral",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Feijão preto",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Farofa",
-          "categoria": "sobremesa"
-        },
-        {
-          "nome": "Panqueca",
-          "categoria": "sobremesa"
+          "nome": "Bolinho de Arroz",
+          "categoria": "guarnicao"
         },
         {
           "nome": "Entrevero",
           "categoria": "carne"
         },
         {
-          "nome": "lentilha com legumes",
+          "nome": "Grão de bico bolinho",
           "categoria": "vegetariano"
         }
       ]
+    },
+    {
+      "dia": "Sábado",
+      "data": "19/12/2026",
+      "itens": []
+    },
+    {
+      "dia": "Domingo",
+      "data": "",
+      "itens": []
     }
   ],
   "refeicoes": [
     "almoco",
     "jantar"
   ],
-  "fonteUrl": "http://restaurante.paginas.ufsc.br/files/2026/11/Card%C3%A1pio-Novembro-2026.pdf",
+  "fonteUrl": "https://restaurante.paginas.ufsc.br/files/2026/12/Cardapio-Dezembro-de-2026.pdf",
   "versao": 2,
-  "atualizadoEm": "2026-12-01T04:57:16.438Z"
+  "atualizadoEm": "2026-12-15T11:24:35.059Z"
 }
